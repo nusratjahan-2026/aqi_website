@@ -15,10 +15,9 @@ def predict(form):
     for k,v in vals.items():
         lo,hi={'Temperature':(-50,60),'WindDirection':(0,360),'RelativeHumidity':(0,100)}.get(k,(0,float('inf')))
         if not lo<=v<=hi or (k=='Pressure' and v==0): raise ValueError(f'Invalid {k} measurement.')
-    loc=form['Location'].strip(); current=form['Current_AQI']; dt=pd.Timestamp(form['DateTime'])
-    if not loc or current not in CATEGORIES or pd.isna(dt): raise ValueError('Enter valid location, date and category.')
-    pm=vals['PM2.5']; expected=CATEGORIES[0 if pm<=12 else 1 if pm<=35.4 else 2 if pm<=55.4 else 3]
-    if current!=expected: raise ValueError(f'Current AQI must match PM2.5 under notebook rules: {expected}.')
+    loc=form['Location'].strip(); dt=pd.Timestamp(form['DateTime'])
+    if not loc or pd.isna(dt): raise ValueError('Enter valid location and date.')
+    pm=vals['PM2.5']; current=CATEGORIES[0 if pm<=12 else 1 if pm<=35.4 else 2 if pm<=55.4 else 3]
     config=joblib.load(ROOT/'feature_configuration.pkl'); scaler=joblib.load(ROOT/'numeric_standard_scaler.pkl')
     model=CatBoostClassifier();model.load_model(str(ROOT/'catboost_air_quality.cbm'))
     row=vals.copy();row.update(Location=loc,Current_AQI=current,Hour=dt.hour,Month=dt.month,DayOfWeek=dt.dayofweek,IsWeekend=int(dt.dayofweek>=5),WindDirection_sin=np.sin(np.radians(vals['WindDirection'])),WindDirection_cos=np.cos(np.radians(vals['WindDirection'])))
