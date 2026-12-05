@@ -1,0 +1,2581 @@
+<section class="panel"><h3>AI-Based Air Quality Prediction and Intelligent Early Warning System</h3><p>**Primary model:** CatBoost Classifier  
+**Dataset:** `CAMS_BD.csv`  
+**Prediction task:** Predict the next-hour AQI category from the current-hour measurements and early warning system.
+
+This we use CatBoost as our model. It includes data inspection, time-aware preprocessing, chronological evaluation, early-warning analysis, and model export.</p><div class="output"></div></section><section class="panel"><h3>Section 1: Google Drive Setup</h3><p>Mount Google Drive so Colab can read the selected CAMS-BD dataset and save the trained model and results.</p><div class="output"><pre>Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount(&quot;/content/drive&quot;, force_remount=True).
+</pre><details><summary>Python source</summary><pre>from google.colab import drive
+drive.mount(&#x27;/content/drive&#x27;)</pre></details></div></section><section class="panel"><h3>Section 2: Install Required Libraries</h3><p>Install CatBoost and the libraries needed for data processing, normalization, visualization, and evaluation.</p><div class="output"><details><summary>Python source</summary><pre>!pip -q install catboost openpyxl</pre></details></div></section><section class="panel"><h3>Section 3: Import Libraries and Define Constants</h3><p>Import the required tools and define the AQI categories, class labels, and random seed used throughout the notebook.</p><div class="output"><pre>Libraries imported successfully.
+</pre><details><summary>Python source</summary><pre>import os
+import warnings
+warnings.filterwarnings(&quot;ignore&quot;)
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+import joblib
+
+from catboost import CatBoostClassifier
+from sklearn.preprocessing import StandardScaler
+from sklearn.metrics import (
+    accuracy_score,
+    precision_score,
+    recall_score,
+    f1_score,
+    classification_report,
+    confusion_matrix,
+    log_loss,
+    precision_recall_curve
+)
+
+RANDOM_STATE = 42
+AQI_CATEGORIES = [&quot;Good&quot;, &quot;Moderate&quot;, &quot;Unhealthy&quot;, &quot;Very Unhealthy&quot;]
+CLASS_MAPPING = {name: i for i, name in enumerate(AQI_CATEGORIES)}
+NUM_CLASSES = len(AQI_CATEGORIES)
+
+print(&quot;Libraries imported successfully.&quot;)</pre></details></div></section><section class="panel"><h3>Section 4: Load the Selected Dataset</h3><p>Load the year-balanced dataset containing complete 24-hour days. Update `FILE_PATH` if the CSV is stored in a different Google Drive folder.</p><div class="output"><pre>Dataset loaded.
+Shape: (13104, 19)
+</pre><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Location</th>
+      <th>DateTime</th>
+      <th>SO2</th>
+      <th>NO</th>
+      <th>NO2</th>
+      <th>NOX</th>
+      <th>CO</th>
+      <th>O3</th>
+      <th>PM2.5</th>
+      <th>PM10</th>
+      <th>WindSpeed</th>
+      <th>WindDirection</th>
+      <th>Temperature</th>
+      <th>RelativeHumidity</th>
+      <th>SolarRadiation</th>
+      <th>Pressure</th>
+      <th>Rainfall</th>
+      <th>VerticalWindSpeed</th>
+      <th>SourceYearFile</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>BARC</td>
+      <td>2012-11-02 00:00:00</td>
+      <td>0.14</td>
+      <td>9.94</td>
+      <td>7.18</td>
+      <td>17.11</td>
+      <td>0.14</td>
+      <td>23.87</td>
+      <td>22.91</td>
+      <td>86.02</td>
+      <td>1.94</td>
+      <td>104.34</td>
+      <td>31.23</td>
+      <td>15.96</td>
+      <td>727.59</td>
+      <td>1005.44</td>
+      <td>1.43</td>
+      <td>1.94</td>
+      <td>2012-2021</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>BARC</td>
+      <td>2012-11-02 01:00:00</td>
+      <td>0.07</td>
+      <td>5.62</td>
+      <td>5.19</td>
+      <td>10.81</td>
+      <td>NaN</td>
+      <td>28.08</td>
+      <td>32.25</td>
+      <td>70.94</td>
+      <td>2.00</td>
+      <td>134.44</td>
+      <td>30.33</td>
+      <td>21.72</td>
+      <td>719.67</td>
+      <td>1006.71</td>
+      <td>0.68</td>
+      <td>1.94</td>
+      <td>2012-2021</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>BARC</td>
+      <td>2012-11-02 02:00:00</td>
+      <td>0.07</td>
+      <td>5.15</td>
+      <td>4.96</td>
+      <td>10.11</td>
+      <td>NaN</td>
+      <td>22.23</td>
+      <td>18.03</td>
+      <td>49.18</td>
+      <td>1.86</td>
+      <td>104.99</td>
+      <td>30.12</td>
+      <td>22.85</td>
+      <td>717.45</td>
+      <td>1006.52</td>
+      <td>1.88</td>
+      <td>1.94</td>
+      <td>2012-2021</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>BARC</td>
+      <td>2012-11-02 03:00:00</td>
+      <td>0.11</td>
+      <td>7.15</td>
+      <td>5.89</td>
+      <td>13.04</td>
+      <td>NaN</td>
+      <td>21.65</td>
+      <td>13.00</td>
+      <td>61.00</td>
+      <td>2.32</td>
+      <td>67.94</td>
+      <td>29.89</td>
+      <td>25.52</td>
+      <td>715.70</td>
+      <td>1006.31</td>
+      <td>NaN</td>
+      <td>1.94</td>
+      <td>2012-2021</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>BARC</td>
+      <td>2012-11-02 04:00:00</td>
+      <td>0.17</td>
+      <td>8.83</td>
+      <td>6.60</td>
+      <td>15.43</td>
+      <td>NaN</td>
+      <td>20.95</td>
+      <td>25.11</td>
+      <td>64.88</td>
+      <td>2.39</td>
+      <td>NaN</td>
+      <td>29.50</td>
+      <td>30.12</td>
+      <td>712.61</td>
+      <td>1006.25</td>
+      <td>1.52</td>
+      <td>1.94</td>
+      <td>2012-2021</td>
+    </tr>
+  </tbody>
+</table><details><summary>Python source</summary><pre>FILE_PATH = &quot;/content/drive/MyDrive/CAMS_BD.csv&quot;
+
+if not os.path.exists(FILE_PATH):
+    raise FileNotFoundError(
+        f&quot;Could not find: {FILE_PATH}\n&quot;
+        &quot;Upload CAMS_BD_10000_per_year_full_days.csv to Google Drive &quot;
+        &quot;and update FILE_PATH.&quot;
+    )
+
+df = pd.read_csv(FILE_PATH, low_memory=False)
+
+print(&quot;Dataset loaded.&quot;)
+print(&quot;Shape:&quot;, df.shape)
+display(df.head())</pre></details></div></section><section class="panel"><h3>Section 5: Explore Dataset Structure</h3><p>Review the dataset size, columns, data types, date range, monitoring stations, and basic descriptive statistics before preprocessing.</p><div class="output"><pre>Rows: 13104
+Columns: 19
+
+Column names:
+[&#x27;Location&#x27;, &#x27;DateTime&#x27;, &#x27;SO2&#x27;, &#x27;NO&#x27;, &#x27;NO2&#x27;, &#x27;NOX&#x27;, &#x27;CO&#x27;, &#x27;O3&#x27;, &#x27;PM2.5&#x27;, &#x27;PM10&#x27;, &#x27;WindSpeed&#x27;, &#x27;WindDirection&#x27;, &#x27;Temperature&#x27;, &#x27;RelativeHumidity&#x27;, &#x27;SolarRadiation&#x27;, &#x27;Pressure&#x27;, &#x27;Rainfall&#x27;, &#x27;VerticalWindSpeed&#x27;, &#x27;SourceYearFile&#x27;]
+
+Data types and non-null counts:
+&lt;class &#x27;pandas.core.frame.DataFrame&#x27;&gt;
+RangeIndex: 13104 entries, 0 to 13103
+Data columns (total 19 columns):
+ #   Column             Non-Null Count  Dtype  
+---  ------             --------------  -----  
+ 0   Location           13104 non-null  object 
+ 1   DateTime           13104 non-null  object 
+ 2   SO2                11594 non-null  float64
+ 3   NO                 12553 non-null  float64
+ 4   NO2                12542 non-null  float64
+ 5   NOX                12832 non-null  float64
+ 6   CO                 11317 non-null  float64
+ 7   O3                 12171 non-null  float64
+ 8   PM2.5              13104 non-null  float64
+ 9   PM10               12663 non-null  float64
+ 10  WindSpeed          11839 non-null  float64
+ 11  WindDirection      11956 non-null  float64
+ 12  Temperature        12327 non-null  float64
+ 13  RelativeHumidity   12628 non-null  float64
+ 14  SolarRadiation     11187 non-null  float64
+ 15  Pressure           11959 non-null  float64
+ 16  Rainfall           8555 non-null   float64
+ 17  VerticalWindSpeed  4893 non-null   float64
+ 18  SourceYearFile     13104 non-null  object 
+dtypes: float64(16), object(3)
+memory usage: 1.9+ MB
+
+Descriptive statistics:
+</pre><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>unique</th>
+      <th>top</th>
+      <th>freq</th>
+      <th>mean</th>
+      <th>std</th>
+      <th>min</th>
+      <th>25%</th>
+      <th>50%</th>
+      <th>75%</th>
+      <th>max</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Location</th>
+      <td>13104</td>
+      <td>19</td>
+      <td>Darussalam</td>
+      <td>1728</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <th>DateTime</th>
+      <td>13104</td>
+      <td>10920</td>
+      <td>2019-01-01 17:00:00</td>
+      <td>5</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <th>SO2</th>
+      <td>11594.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>6.195145</td>
+      <td>12.924881</td>
+      <td>0.0</td>
+      <td>1.3</td>
+      <td>3.01</td>
+      <td>7.56</td>
+      <td>274.99</td>
+    </tr>
+    <tr>
+      <th>NO</th>
+      <td>12553.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>21.695971</td>
+      <td>38.625134</td>
+      <td>0.0</td>
+      <td>3.01</td>
+      <td>6.46</td>
+      <td>21.7</td>
+      <td>391.26</td>
+    </tr>
+    <tr>
+      <th>NO2</th>
+      <td>12542.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>13.331133</td>
+      <td>14.003023</td>
+      <td>0.0</td>
+      <td>3.94</td>
+      <td>8.71</td>
+      <td>17.44</td>
+      <td>114.07</td>
+    </tr>
+    <tr>
+      <th>NOX</th>
+      <td>12832.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>33.466286</td>
+      <td>44.977317</td>
+      <td>0.01</td>
+      <td>7.6975</td>
+      <td>16.215</td>
+      <td>39.5225</td>
+      <td>391.26</td>
+    </tr>
+    <tr>
+      <th>CO</th>
+      <td>11317.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>1.731734</td>
+      <td>1.622933</td>
+      <td>0.0</td>
+      <td>0.7</td>
+      <td>1.27</td>
+      <td>2.1</td>
+      <td>24.28</td>
+    </tr>
+    <tr>
+      <th>O3</th>
+      <td>12171.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>12.559982</td>
+      <td>19.459349</td>
+      <td>0.0</td>
+      <td>2.24</td>
+      <td>5.65</td>
+      <td>14.25</td>
+      <td>358.77</td>
+    </tr>
+    <tr>
+      <th>PM2.5</th>
+      <td>13104.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>96.168481</td>
+      <td>93.910258</td>
+      <td>1.77</td>
+      <td>32.1975</td>
+      <td>71.1</td>
+      <td>133.87</td>
+      <td>2218.0</td>
+    </tr>
+    <tr>
+      <th>PM10</th>
+      <td>12663.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>152.096126</td>
+      <td>157.355919</td>
+      <td>0.57</td>
+      <td>63.595</td>
+      <td>119.8</td>
+      <td>199.735</td>
+      <td>7193.9</td>
+    </tr>
+    <tr>
+      <th>WindSpeed</th>
+      <td>11839.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>1.907893</td>
+      <td>4.040386</td>
+      <td>0.0</td>
+      <td>0.44</td>
+      <td>0.82</td>
+      <td>2.05</td>
+      <td>34.24</td>
+    </tr>
+    <tr>
+      <th>WindDirection</th>
+      <td>11956.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>171.103054</td>
+      <td>104.47182</td>
+      <td>0.0</td>
+      <td>80.7275</td>
+      <td>170.745</td>
+      <td>263.1975</td>
+      <td>360.0</td>
+    </tr>
+    <tr>
+      <th>Temperature</th>
+      <td>12327.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>24.230464</td>
+      <td>10.848258</td>
+      <td>-53.27</td>
+      <td>20.69</td>
+      <td>25.45</td>
+      <td>29.05</td>
+      <td>81.63</td>
+    </tr>
+    <tr>
+      <th>RelativeHumidity</th>
+      <td>12628.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>72.939889</td>
+      <td>29.523287</td>
+      <td>-98.17</td>
+      <td>57.46</td>
+      <td>75.68</td>
+      <td>88.005</td>
+      <td>500.0</td>
+    </tr>
+    <tr>
+      <th>SolarRadiation</th>
+      <td>11187.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>291.120589</td>
+      <td>342.849981</td>
+      <td>-1.86</td>
+      <td>8.11</td>
+      <td>108.6</td>
+      <td>511.49</td>
+      <td>1064.87</td>
+    </tr>
+    <tr>
+      <th>Pressure</th>
+      <td>11959.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>921.024931</td>
+      <td>269.59839</td>
+      <td>-143.4</td>
+      <td>998.9</td>
+      <td>1006.44</td>
+      <td>1012.8</td>
+      <td>1551.73</td>
+    </tr>
+    <tr>
+      <th>Rainfall</th>
+      <td>8555.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>15.655416</td>
+      <td>116.648729</td>
+      <td>-0.36</td>
+      <td>0.02</td>
+      <td>0.05</td>
+      <td>0.44</td>
+      <td>1117.2</td>
+    </tr>
+    <tr>
+      <th>VerticalWindSpeed</th>
+      <td>4893.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>2.521189</td>
+      <td>9.45523</td>
+      <td>-26.22</td>
+      <td>0.12</td>
+      <td>0.76</td>
+      <td>1.46</td>
+      <td>70.17</td>
+    </tr>
+    <tr>
+      <th>SourceYearFile</th>
+      <td>13104</td>
+      <td>4</td>
+      <td>2012-2021</td>
+      <td>10080</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+  </tbody>
+</table><pre>
+Date range: 2012-11-02 00:00:00 to 2024-12-03 23:00:00
+
+Year-wise row counts:
+</pre><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Rows</th>
+    </tr>
+    <tr>
+      <th>DateTime</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>2012</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2013</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2014</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2015</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2016</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2017</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2018</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2019</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2020</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2021</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2022</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2023</th>
+      <td>1008</td>
+    </tr>
+    <tr>
+      <th>2024</th>
+      <td>1008</td>
+    </tr>
+  </tbody>
+</table><pre>
+Number of monitoring stations: 19
+</pre><details><summary>Python source</summary><pre>print(&quot;Rows:&quot;, df.shape[0])
+print(&quot;Columns:&quot;, df.shape[1])
+print(&quot;\nColumn names:&quot;)
+print(df.columns.tolist())
+
+print(&quot;\nData types and non-null counts:&quot;)
+df.info()
+
+print(&quot;\nDescriptive statistics:&quot;)
+display(df.describe(include=&quot;all&quot;).T)
+
+if &quot;DateTime&quot; in df.columns:
+    parsed_dates = pd.to_datetime(df[&quot;DateTime&quot;], errors=&quot;coerce&quot;)
+    print(&quot;\nDate range:&quot;, parsed_dates.min(), &quot;to&quot;, parsed_dates.max())
+    print(&quot;\nYear-wise row counts:&quot;)
+    display(parsed_dates.dt.year.value_counts().sort_index().rename(&quot;Rows&quot;).to_frame())
+
+if &quot;Location&quot; in df.columns:
+    print(&quot;\nNumber of monitoring stations:&quot;, df[&quot;Location&quot;].nunique())</pre></details></div></section><section class="panel"><h3>Section 6: Analyze Missing Values</h3><p>Measure missing-value counts and percentages for every feature. This report is used to guide the preprocessing decisions in the following sections.</p><div class="output"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Missing_Count</th>
+      <th>Missing_Percentage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>VerticalWindSpeed</th>
+      <td>8211</td>
+      <td>62.66</td>
+    </tr>
+    <tr>
+      <th>Rainfall</th>
+      <td>4549</td>
+      <td>34.71</td>
+    </tr>
+    <tr>
+      <th>SolarRadiation</th>
+      <td>1917</td>
+      <td>14.63</td>
+    </tr>
+    <tr>
+      <th>CO</th>
+      <td>1787</td>
+      <td>13.64</td>
+    </tr>
+    <tr>
+      <th>SO2</th>
+      <td>1510</td>
+      <td>11.52</td>
+    </tr>
+    <tr>
+      <th>WindSpeed</th>
+      <td>1265</td>
+      <td>9.65</td>
+    </tr>
+    <tr>
+      <th>WindDirection</th>
+      <td>1148</td>
+      <td>8.76</td>
+    </tr>
+    <tr>
+      <th>Pressure</th>
+      <td>1145</td>
+      <td>8.74</td>
+    </tr>
+    <tr>
+      <th>O3</th>
+      <td>933</td>
+      <td>7.12</td>
+    </tr>
+    <tr>
+      <th>Temperature</th>
+      <td>777</td>
+      <td>5.93</td>
+    </tr>
+    <tr>
+      <th>NO2</th>
+      <td>562</td>
+      <td>4.29</td>
+    </tr>
+    <tr>
+      <th>NO</th>
+      <td>551</td>
+      <td>4.20</td>
+    </tr>
+    <tr>
+      <th>RelativeHumidity</th>
+      <td>476</td>
+      <td>3.63</td>
+    </tr>
+    <tr>
+      <th>PM10</th>
+      <td>441</td>
+      <td>3.37</td>
+    </tr>
+    <tr>
+      <th>NOX</th>
+      <td>272</td>
+      <td>2.08</td>
+    </tr>
+    <tr>
+      <th>DateTime</th>
+      <td>0</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>Location</th>
+      <td>0</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>PM2.5</th>
+      <td>0</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>SourceYearFile</th>
+      <td>0</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table><pre>Total missing cells: 25544
+Exact duplicate rows: 0
+Rows involved in duplicate Location-DateTime pairs: 0
+</pre><details><summary>Python source</summary><pre>missing_report = pd.DataFrame({
+    &quot;Missing_Count&quot;: df.isna().sum(),
+    &quot;Missing_Percentage&quot;: (df.isna().mean() * 100).round(2)
+}).sort_values(&quot;Missing_Percentage&quot;, ascending=False)
+
+display(missing_report)
+print(&quot;Total missing cells:&quot;, int(df.isna().sum().sum()))
+print(&quot;Exact duplicate rows:&quot;, int(df.duplicated().sum()))
+
+if {&quot;Location&quot;, &quot;DateTime&quot;}.issubset(df.columns):
+    duplicate_pairs = df.duplicated(subset=[&quot;Location&quot;, &quot;DateTime&quot;], keep=False)
+    print(&quot;Rows involved in duplicate Location-DateTime pairs:&quot;,
+          int(duplicate_pairs.sum()))</pre></details></div></section><section class="panel"><h3>Section 7: Validate Columns and Clean Invalid Values</h3><p>Validate the expected CAMS-BD columns, parse timestamps, remove duplicate station-time records, and convert invalid sensor values to missing values. `VerticalWindSpeed` is dropped because it has an exceptionally high missing-value rate.</p><div class="output"><pre>Cleaned shape: (13104, 18)
+Unique locations: 19
+Date range: 2012-11-02 00:00:00 to 2024-12-03 23:00:00
+VerticalWindSpeed removed.
+</pre><details><summary>Python source</summary><pre>required_columns = [
+    &quot;Location&quot;, &quot;DateTime&quot;, &quot;SO2&quot;, &quot;NO&quot;, &quot;NO2&quot;, &quot;NOX&quot;, &quot;CO&quot;, &quot;O3&quot;,
+    &quot;PM2.5&quot;, &quot;PM10&quot;, &quot;WindSpeed&quot;, &quot;WindDirection&quot;, &quot;Temperature&quot;,
+    &quot;RelativeHumidity&quot;, &quot;SolarRadiation&quot;, &quot;Pressure&quot;, &quot;Rainfall&quot;,
+    &quot;VerticalWindSpeed&quot;, &quot;SourceYearFile&quot;
+]
+
+missing_columns = [c for c in required_columns if c not in df.columns]
+if missing_columns:
+    raise ValueError(f&quot;Expected columns missing from dataset: {missing_columns}&quot;)
+
+df = df.copy()
+df[&quot;DateTime&quot;] = pd.to_datetime(df[&quot;DateTime&quot;], errors=&quot;coerce&quot;)
+df[&quot;Location&quot;] = df[&quot;Location&quot;].astype(&quot;string&quot;).str.strip()
+df = df.dropna(subset=[&quot;DateTime&quot;, &quot;Location&quot;]).copy()
+df = df[df[&quot;Location&quot;].ne(&quot;&quot;)].copy()
+
+df = df.sort_values([&quot;Location&quot;, &quot;DateTime&quot;])
+df = df.drop_duplicates(subset=[&quot;Location&quot;, &quot;DateTime&quot;], keep=&quot;last&quot;).copy()
+
+measurement_columns = [
+    &quot;SO2&quot;, &quot;NO&quot;, &quot;NO2&quot;, &quot;NOX&quot;, &quot;CO&quot;, &quot;O3&quot;, &quot;PM2.5&quot;, &quot;PM10&quot;,
+    &quot;WindSpeed&quot;, &quot;WindDirection&quot;, &quot;Temperature&quot;, &quot;RelativeHumidity&quot;,
+    &quot;SolarRadiation&quot;, &quot;Pressure&quot;, &quot;Rainfall&quot;, &quot;VerticalWindSpeed&quot;
+]
+
+for col in measurement_columns:
+    df[col] = pd.to_numeric(df[col], errors=&quot;coerce&quot;)
+
+# Convert known sentinel values to missing values.
+for col in [&quot;Temperature&quot;, &quot;RelativeHumidity&quot;]:
+    df.loc[df[col] &lt;= -90, col] = np.nan
+
+# Negative pollutant concentrations and physically invalid sensor values.
+pollutant_columns = [&quot;SO2&quot;, &quot;NO&quot;, &quot;NO2&quot;, &quot;NOX&quot;, &quot;CO&quot;, &quot;O3&quot;, &quot;PM2.5&quot;, &quot;PM10&quot;]
+for col in pollutant_columns:
+    df.loc[df[col] &lt; 0, col] = np.nan
+
+df.loc[df[&quot;WindSpeed&quot;] &lt; 0, &quot;WindSpeed&quot;] = np.nan
+df.loc[df[&quot;Rainfall&quot;] &lt; 0, &quot;Rainfall&quot;] = np.nan
+df.loc[df[&quot;SolarRadiation&quot;] &lt; 0, &quot;SolarRadiation&quot;] = np.nan
+df.loc[df[&quot;Pressure&quot;] &lt;= 0, &quot;Pressure&quot;] = np.nan
+df.loc[~df[&quot;RelativeHumidity&quot;].between(0, 100), &quot;RelativeHumidity&quot;] = np.nan
+df.loc[~df[&quot;WindDirection&quot;].between(0, 360), &quot;WindDirection&quot;] = np.nan
+df.loc[~df[&quot;Temperature&quot;].between(-50, 60), &quot;Temperature&quot;] = np.nan
+
+# Drop the feature with very high missingness.
+df = df.drop(columns=[&quot;VerticalWindSpeed&quot;])
+
+print(&quot;Cleaned shape:&quot;, df.shape)
+print(&quot;Unique locations:&quot;, df[&quot;Location&quot;].nunique())
+print(&quot;Date range:&quot;, df[&quot;DateTime&quot;].min(), &quot;to&quot;, df[&quot;DateTime&quot;].max())
+print(&quot;VerticalWindSpeed removed.&quot;)</pre></details></div></section><section class="panel"><h3>Section 8: Define AQI Classification</h3><p>Convert PM2.5 concentrations into the four AQI categories used in this project. PM2.5 is not imputed because it defines the target label.</p><div class="output"><pre>Current-hour category distribution:
+</pre><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Records</th>
+    </tr>
+    <tr>
+      <th>Current_AQI</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Good</th>
+      <td>518</td>
+    </tr>
+    <tr>
+      <th>Moderate</th>
+      <td>3126</td>
+    </tr>
+    <tr>
+      <th>Unhealthy</th>
+      <td>1863</td>
+    </tr>
+    <tr>
+      <th>Very Unhealthy</th>
+      <td>7597</td>
+    </tr>
+  </tbody>
+</table><details><summary>Python source</summary><pre>def classify_aqi(pm25):
+    if pd.isna(pm25) or pm25 &lt; 0:
+        return np.nan
+    if pm25 &lt;= 12.0:
+        return &quot;Good&quot;
+    elif pm25 &lt;= 35.4:
+        return &quot;Moderate&quot;
+    elif pm25 &lt;= 55.4:
+        return &quot;Unhealthy&quot;
+    else:
+        return &quot;Very Unhealthy&quot;
+
+# Keep only rows with an observed PM2.5 value for the current-hour input
+# and for constructing a reliable next-hour AQI label.
+df = df.dropna(subset=[&quot;PM2.5&quot;]).copy()
+df[&quot;Current_AQI&quot;] = df[&quot;PM2.5&quot;].apply(classify_aqi)
+
+print(&quot;Current-hour category distribution:&quot;)
+display(
+    df[&quot;Current_AQI&quot;]
+    .value_counts()
+    .reindex(AQI_CATEGORIES, fill_value=0)
+    .rename(&quot;Records&quot;)
+    .to_frame()
+)</pre></details></div></section><section class="panel"><h3>Section 9: Sort Records and Create the Next-Hour Target</h3><p>Sort observations by station and time, then pair each row with the next observation exactly one hour later. Rows without a valid next-hour PM2.5 category are excluded from supervised learning.</p><div class="output"><pre>Rows with a valid next-hour target: 12685
+
+Next-hour target distribution:
+</pre><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Records</th>
+    </tr>
+    <tr>
+      <th>Target_AQI</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Good</th>
+      <td>507</td>
+    </tr>
+    <tr>
+      <th>Moderate</th>
+      <td>3043</td>
+    </tr>
+    <tr>
+      <th>Unhealthy</th>
+      <td>1810</td>
+    </tr>
+    <tr>
+      <th>Very Unhealthy</th>
+      <td>7325</td>
+    </tr>
+  </tbody>
+</table><details><summary>Python source</summary><pre>df = df.sort_values([&quot;Location&quot;, &quot;DateTime&quot;]).copy()
+
+df[&quot;Next_DateTime&quot;] = df.groupby(&quot;Location&quot;)[&quot;DateTime&quot;].shift(-1)
+df[&quot;Target_AQI&quot;] = df.groupby(&quot;Location&quot;)[&quot;Current_AQI&quot;].shift(-1)
+df[&quot;Time_Difference&quot;] = df[&quot;Next_DateTime&quot;] - df[&quot;DateTime&quot;]
+
+consecutive_hour_mask = df[&quot;Time_Difference&quot;].eq(pd.Timedelta(hours=1))
+df = df.loc[consecutive_hour_mask].copy()
+df = df.dropna(subset=[&quot;Current_AQI&quot;, &quot;Target_AQI&quot;]).reset_index(drop=True)
+
+print(&quot;Rows with a valid next-hour target:&quot;, len(df))
+print(&quot;\nNext-hour target distribution:&quot;)
+target_counts = (
+    df[&quot;Target_AQI&quot;].value_counts().reindex(AQI_CATEGORIES, fill_value=0)
+)
+display(target_counts.rename(&quot;Records&quot;).to_frame())</pre></details></div></section><section class="panel"><h3>Section 10: Create Time Features and Select Predictors</h3><p>Create calendar features and encode wind direction using sine and cosine so that directions near 0° and 360° are treated as close. Keep PM2.5 as an observed input and do not impute it.</p><div class="output"><pre>Number of samples: 12685
+Number of features: 37
+Numerical features: 35
+Categorical features: [&#x27;Location&#x27;, &#x27;Current_AQI&#x27;]
+Target classes: {&#x27;Good&#x27;: 0, &#x27;Moderate&#x27;: 1, &#x27;Unhealthy&#x27;: 2, &#x27;Very Unhealthy&#x27;: 3}
+</pre><details><summary>Python source</summary><pre>df[&quot;Hour&quot;] = df[&quot;DateTime&quot;].dt.hour
+df[&quot;Month&quot;] = df[&quot;DateTime&quot;].dt.month
+df[&quot;DayOfWeek&quot;] = df[&quot;DateTime&quot;].dt.dayofweek
+df[&quot;IsWeekend&quot;] = (df[&quot;DayOfWeek&quot;] &gt;= 5).astype(&quot;int8&quot;)
+
+# Circular representation of wind direction.
+wind_radians = np.deg2rad(df[&quot;WindDirection&quot;])
+df[&quot;WindDirection_sin&quot;] = np.sin(wind_radians)
+df[&quot;WindDirection_cos&quot;] = np.cos(wind_radians)
+
+base_measurements = [
+    &quot;SO2&quot;, &quot;NO&quot;, &quot;NO2&quot;, &quot;NOX&quot;, &quot;CO&quot;, &quot;O3&quot;, &quot;PM2.5&quot;, &quot;PM10&quot;,
+    &quot;WindSpeed&quot;, &quot;Temperature&quot;, &quot;RelativeHumidity&quot;,
+    &quot;SolarRadiation&quot;, &quot;Pressure&quot;, &quot;Rainfall&quot;,
+    &quot;WindDirection_sin&quot;, &quot;WindDirection_cos&quot;
+]
+
+# Missingness flags preserve information about sensor availability.
+missing_indicator_source = [
+    &quot;SO2&quot;, &quot;NO&quot;, &quot;NO2&quot;, &quot;NOX&quot;, &quot;CO&quot;, &quot;O3&quot;, &quot;PM2.5&quot;, &quot;PM10&quot;,
+    &quot;WindSpeed&quot;, &quot;WindDirection&quot;, &quot;Temperature&quot;, &quot;RelativeHumidity&quot;,
+    &quot;SolarRadiation&quot;, &quot;Pressure&quot;, &quot;Rainfall&quot;
+]
+for col in missing_indicator_source:
+    df[col + &quot;_Missing&quot;] = df[col].isna().astype(&quot;int8&quot;)
+
+missing_indicator_features = [c + &quot;_Missing&quot; for c in missing_indicator_source]
+time_features = [&quot;Hour&quot;, &quot;Month&quot;, &quot;DayOfWeek&quot;, &quot;IsWeekend&quot;]
+categorical_features = [&quot;Location&quot;, &quot;Current_AQI&quot;]
+
+numeric_features = base_measurements + time_features + missing_indicator_features
+feature_columns = numeric_features + categorical_features
+
+X = df[feature_columns].copy()
+y = df[&quot;Target_AQI&quot;].map(CLASS_MAPPING).astype(&quot;int64&quot;)
+
+feature_timestamps = df[&quot;DateTime&quot;].reset_index(drop=True)
+target_timestamps = df[&quot;Next_DateTime&quot;].reset_index(drop=True)
+X = X.reset_index(drop=True)
+y = y.reset_index(drop=True)
+
+print(&quot;Number of samples:&quot;, len(X))
+print(&quot;Number of features:&quot;, len(feature_columns))
+print(&quot;Numerical features:&quot;, len(numeric_features))
+print(&quot;Categorical features:&quot;, categorical_features)
+print(&quot;Target classes:&quot;, CLASS_MAPPING)</pre></details></div></section><section class="panel"><h3>Section 11: Prepare Chronological Training, Validation, and Test Sets</h3><p>Split the data in time order (70% training, 15% validation, 15% testing). The split is based on the target timestamp, ensuring that training labels do not extend into later validation or test periods.</p><div class="output"><pre>Training: 8,879 rows (70.00%), 2012-11-02 01:00:00 to 2021-03-05 05:00:00
+Validation: 1,903 rows (15.00%), 2021-03-05 06:00:00 to 2023-02-12 07:00:00
+Testing: 1,903 rows (15.00%), 2023-02-12 08:00:00 to 2024-12-03 23:00:00
+
+Target-time cutoffs: 2021-03-05 05:00:00 | 2023-02-12 07:00:00
+
+Training target distribution:
+</pre><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Records</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Good</th>
+      <td>365</td>
+    </tr>
+    <tr>
+      <th>Moderate</th>
+      <td>1958</td>
+    </tr>
+    <tr>
+      <th>Unhealthy</th>
+      <td>1063</td>
+    </tr>
+    <tr>
+      <th>Very Unhealthy</th>
+      <td>5493</td>
+    </tr>
+  </tbody>
+</table><pre>
+Validation target distribution:
+</pre><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Records</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Good</th>
+      <td>32</td>
+    </tr>
+    <tr>
+      <th>Moderate</th>
+      <td>408</td>
+    </tr>
+    <tr>
+      <th>Unhealthy</th>
+      <td>412</td>
+    </tr>
+    <tr>
+      <th>Very Unhealthy</th>
+      <td>1051</td>
+    </tr>
+  </tbody>
+</table><pre>
+Testing target distribution:
+</pre><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Records</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Good</th>
+      <td>110</td>
+    </tr>
+    <tr>
+      <th>Moderate</th>
+      <td>677</td>
+    </tr>
+    <tr>
+      <th>Unhealthy</th>
+      <td>335</td>
+    </tr>
+    <tr>
+      <th>Very Unhealthy</th>
+      <td>781</td>
+    </tr>
+  </tbody>
+</table><details><summary>Python source</summary><pre>order = np.argsort(target_timestamps.to_numpy(), kind=&quot;stable&quot;)
+target_timestamps = target_timestamps.iloc[order].reset_index(drop=True)
+feature_timestamps = feature_timestamps.iloc[order].reset_index(drop=True)
+X = X.iloc[order].reset_index(drop=True)
+y = y.iloc[order].reset_index(drop=True)
+
+n_rows = len(X)
+train_position = max(1, int(np.floor(n_rows * 0.70)) - 1)
+val_position = max(train_position + 1, int(np.floor(n_rows * 0.85)) - 1)
+
+train_cutoff = target_timestamps.iloc[train_position]
+val_cutoff = target_timestamps.iloc[val_position]
+
+train_mask = target_timestamps &lt;= train_cutoff
+val_mask = (target_timestamps &gt; train_cutoff) &amp; (target_timestamps &lt;= val_cutoff)
+test_mask = target_timestamps &gt; val_cutoff
+
+X_train = X.loc[train_mask].copy()
+X_val = X.loc[val_mask].copy()
+X_test = X.loc[test_mask].copy()
+
+time_train = feature_timestamps.loc[train_mask].reset_index(drop=True)
+time_val = feature_timestamps.loc[val_mask].reset_index(drop=True)
+time_test = feature_timestamps.loc[test_mask].reset_index(drop=True)
+
+y_train = y.loc[train_mask].to_numpy()
+y_val = y.loc[val_mask].to_numpy()
+y_test = y.loc[test_mask].to_numpy()
+
+current_category_val = X_val[&quot;Current_AQI&quot;].map(CLASS_MAPPING).reset_index(drop=True)
+current_category_test = X_test[&quot;Current_AQI&quot;].map(CLASS_MAPPING).reset_index(drop=True)
+
+def split_summary(name, mask):
+    part_times = target_timestamps.loc[mask]
+    print(
+        f&quot;{name}: {int(mask.sum()):,} rows &quot;
+        f&quot;({mask.mean() * 100:.2f}%), &quot;
+        f&quot;{part_times.min()} to {part_times.max()}&quot;
+    )
+
+split_summary(&quot;Training&quot;, train_mask)
+split_summary(&quot;Validation&quot;, val_mask)
+split_summary(&quot;Testing&quot;, test_mask)
+
+print(&quot;\nTarget-time cutoffs:&quot;, train_cutoff, &quot;|&quot;, val_cutoff)
+
+if min(len(X_train), len(X_val), len(X_test)) == 0:
+    raise ValueError(&quot;A chronological split is empty.&quot;)
+
+train_classes = set(np.unique(y_train))
+missing_train_classes = set(range(NUM_CLASSES)) - train_classes
+if missing_train_classes:
+    missing_names = [AQI_CATEGORIES[i] for i in sorted(missing_train_classes)]
+    raise ValueError(
+        f&quot;These target classes are absent from training: {missing_names}. &quot;
+        &quot;CatBoost cannot learn a class absent from the training partition.&quot;
+    )
+
+for split_name, target in [
+    (&quot;Training&quot;, y_train), (&quot;Validation&quot;, y_val), (&quot;Testing&quot;, y_test)
+]:
+    print(f&quot;\n{split_name} target distribution:&quot;)
+    display(
+        pd.Series(target)
+        .map({v: k for k, v in CLASS_MAPPING.items()})
+        .value_counts()
+        .reindex(AQI_CATEGORIES, fill_value=0)
+        .rename(&quot;Records&quot;)
+        .to_frame()
+    )</pre></details></div></section><section class="panel"><h3>Section 12: Impute Missing Values and Normalize Numerical Features</h3><p>Use causal, time-aware forward filling for short gaps within each station, then apply station-wise training medians (season-aware for rainfall) and training-set global medians as fallbacks. Fit the scaler on training data only; PM2.5 is never imputed, and categorical columns remain native for CatBoost.</p><div class="output"><pre>Remaining missing values:
+Train: 0
+Validation: 0
+Test: 0
+\nNumeric features standardized using training-set mean and standard deviation.
+PM2.5 imputation: none.
+</pre><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>SO2</th>
+      <th>NO</th>
+      <th>NO2</th>
+      <th>NOX</th>
+      <th>CO</th>
+      <th>O3</th>
+      <th>PM2.5</th>
+      <th>PM10</th>
+      <th>WindSpeed</th>
+      <th>Temperature</th>
+      <th>...</th>
+      <th>PM10_Missing</th>
+      <th>WindSpeed_Missing</th>
+      <th>WindDirection_Missing</th>
+      <th>Temperature_Missing</th>
+      <th>RelativeHumidity_Missing</th>
+      <th>SolarRadiation_Missing</th>
+      <th>Pressure_Missing</th>
+      <th>Rainfall_Missing</th>
+      <th>Location</th>
+      <th>Current_AQI</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>-0.405662</td>
+      <td>-0.368936</td>
+      <td>-0.562868</td>
+      <td>-0.453388</td>
+      <td>-1.239253</td>
+      <td>0.848892</td>
+      <td>-0.897116</td>
+      <td>-0.469423</td>
+      <td>-0.046429</td>
+      <td>1.038671</td>
+      <td>...</td>
+      <td>-0.18603</td>
+      <td>-0.302418</td>
+      <td>-0.293456</td>
+      <td>-0.248651</td>
+      <td>-0.220308</td>
+      <td>-0.438329</td>
+      <td>-0.404782</td>
+      <td>-0.614538</td>
+      <td>BARC</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>-0.410765</td>
+      <td>-0.468872</td>
+      <td>-0.698441</td>
+      <td>-0.579391</td>
+      <td>-0.627782</td>
+      <td>1.119628</td>
+      <td>-0.792514</td>
+      <td>-0.556615</td>
+      <td>-0.032815</td>
+      <td>0.906458</td>
+      <td>...</td>
+      <td>-0.18603</td>
+      <td>-0.302418</td>
+      <td>-0.293456</td>
+      <td>-0.248651</td>
+      <td>-0.220308</td>
+      <td>-0.438329</td>
+      <td>-0.404782</td>
+      <td>-0.614538</td>
+      <td>BARC</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>-0.410765</td>
+      <td>-0.479745</td>
+      <td>-0.714110</td>
+      <td>-0.593392</td>
+      <td>-0.627782</td>
+      <td>0.743427</td>
+      <td>-0.951768</td>
+      <td>-0.682430</td>
+      <td>-0.064580</td>
+      <td>0.875609</td>
+      <td>...</td>
+      <td>-0.18603</td>
+      <td>-0.302418</td>
+      <td>-0.293456</td>
+      <td>-0.248651</td>
+      <td>-0.220308</td>
+      <td>-0.438329</td>
+      <td>-0.404782</td>
+      <td>-0.614538</td>
+      <td>BARC</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>-0.407849</td>
+      <td>-0.433478</td>
+      <td>-0.650752</td>
+      <td>-0.534790</td>
+      <td>-0.627782</td>
+      <td>0.706129</td>
+      <td>-1.008101</td>
+      <td>-0.614088</td>
+      <td>0.039793</td>
+      <td>0.841821</td>
+      <td>...</td>
+      <td>-0.18603</td>
+      <td>-0.302418</td>
+      <td>-0.293456</td>
+      <td>-0.248651</td>
+      <td>-0.220308</td>
+      <td>-0.438329</td>
+      <td>-0.404782</td>
+      <td>1.627238</td>
+      <td>BARC</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>-0.403474</td>
+      <td>-0.394614</td>
+      <td>-0.602382</td>
+      <td>-0.486989</td>
+      <td>-0.627782</td>
+      <td>0.661113</td>
+      <td>-0.872477</td>
+      <td>-0.591654</td>
+      <td>0.055676</td>
+      <td>0.784529</td>
+      <td>...</td>
+      <td>-0.18603</td>
+      <td>-0.302418</td>
+      <td>3.407670</td>
+      <td>-0.248651</td>
+      <td>-0.220308</td>
+      <td>-0.438329</td>
+      <td>-0.404782</td>
+      <td>-0.614538</td>
+      <td>BARC</td>
+      <td>Moderate</td>
+    </tr>
+  </tbody>
+</table><details><summary>Python source</summary><pre># Numeric columns eligible for short-gap, past-only filling.
+# Past-only filling avoids using future observations to reconstruct a feature.
+interpolation_features = [
+    &quot;Temperature&quot;, &quot;RelativeHumidity&quot;, &quot;SolarRadiation&quot;,
+    &quot;WindSpeed&quot;, &quot;Pressure&quot;, &quot;WindDirection_sin&quot;, &quot;WindDirection_cos&quot;
+]
+
+# Fit fallback medians using TRAINING DATA ONLY.
+global_medians = X_train[numeric_features].median().fillna(0)
+
+station_medians = (
+    X_train.groupby(&quot;Location&quot;)[numeric_features]
+    .median()
+)
+
+# Rainfall uses station-and-month medians to account for seasonal differences.
+rainfall_station_month = (
+    X_train.groupby([&quot;Location&quot;, &quot;Month&quot;])[&quot;Rainfall&quot;]
+    .median()
+)
+
+def interpolate_short_gaps(partition, time_values):
+    result = partition.copy()
+    result[&quot;_time_for_imputation&quot;] = pd.to_datetime(
+        pd.Series(time_values).to_numpy()
+    )
+
+    for station, index_values in result.groupby(&quot;Location&quot;).groups.items():
+        group = result.loc[index_values].sort_values(&quot;_time_for_imputation&quot;)
+
+        # Causal time-aware fill: only earlier observations are used.
+        for col in interpolation_features:
+            result.loc[group.index, col] = group[col].ffill(limit=2).to_numpy()
+
+    return result.drop(columns=[&quot;_time_for_imputation&quot;])
+
+def apply_training_median_fallbacks(partition):
+    result = partition.copy()
+
+    # Station-wise median for pollutant and weather measurements.
+    for col in numeric_features:
+        if col == &quot;Rainfall&quot;:
+            continue
+        station_values = result[&quot;Location&quot;].map(station_medians[col])
+        result[col] = result[col].fillna(station_values)
+        result[col] = result[col].fillna(global_medians[col])
+
+    # Season-aware station median for rainfall; then station/global fallback.
+    rainfall_values = [
+        rainfall_station_month.get((loc, month), np.nan)
+        for loc, month in zip(result[&quot;Location&quot;], result[&quot;Month&quot;])
+    ]
+    result[&quot;Rainfall&quot;] = result[&quot;Rainfall&quot;].fillna(
+        pd.Series(rainfall_values, index=result.index)
+    )
+    result[&quot;Rainfall&quot;] = result[&quot;Rainfall&quot;].fillna(
+        result[&quot;Location&quot;].map(station_medians[&quot;Rainfall&quot;])
+    )
+    result[&quot;Rainfall&quot;] = result[&quot;Rainfall&quot;].fillna(global_medians[&quot;Rainfall&quot;])
+
+    # CatBoost handles categorical features natively.
+    for col in categorical_features:
+        result[col] = result[col].fillna(&quot;Unknown&quot;).astype(str)
+
+    return result
+
+X_train = interpolate_short_gaps(X_train, time_train)
+X_val = interpolate_short_gaps(X_val, time_val)
+X_test = interpolate_short_gaps(X_test, time_test)
+
+X_train = apply_training_median_fallbacks(X_train)
+X_val = apply_training_median_fallbacks(X_val)
+X_test = apply_training_median_fallbacks(X_test)
+
+# Safety check: PM2.5 must not be imputed; rows were filtered before target creation.
+if X_train[&quot;PM2.5&quot;].isna().any() or X_val[&quot;PM2.5&quot;].isna().any() or X_test[&quot;PM2.5&quot;].isna().any():
+    raise ValueError(&quot;Unexpected missing PM2.5 values remain.&quot;)
+
+# Normalize numeric features using parameters learned from training data only.
+scaler = StandardScaler()
+X_train.loc[:, numeric_features] = scaler.fit_transform(X_train[numeric_features])
+X_val.loc[:, numeric_features] = scaler.transform(X_val[numeric_features])
+X_test.loc[:, numeric_features] = scaler.transform(X_test[numeric_features])
+
+print(&quot;Remaining missing values:&quot;)
+print(&quot;Train:&quot;, int(X_train.isna().sum().sum()))
+print(&quot;Validation:&quot;, int(X_val.isna().sum().sum()))
+print(&quot;Test:&quot;, int(X_test.isna().sum().sum()))
+print(&quot;\\nNumeric features standardized using training-set mean and standard deviation.&quot;)
+print(&quot;PM2.5 imputation: none.&quot;)
+
+display(X_train.head())</pre></details></div></section><section class="panel"><h3>Section 13: Define CatBoost Evaluation Functions</h3><p>Create reusable functions for classification metrics and readable class-level reports. These functions evaluate CatBoost only; no comparison models are included.</p><div class="output"><details><summary>Python source</summary><pre>def evaluate_classifier(y_true, y_pred, y_prob):
+    return {
+        &quot;Accuracy&quot;: accuracy_score(y_true, y_pred),
+        &quot;Precision_macro&quot;: precision_score(
+            y_true, y_pred, average=&quot;macro&quot;, zero_division=0
+        ),
+        &quot;Recall_macro&quot;: recall_score(
+            y_true, y_pred, average=&quot;macro&quot;, zero_division=0
+        ),
+        &quot;F1_macro&quot;: f1_score(
+            y_true, y_pred, average=&quot;macro&quot;, zero_division=0
+        ),
+        &quot;Log_Loss&quot;: log_loss(
+            y_true, y_prob, labels=np.arange(NUM_CLASSES)
+        )
+    }
+
+def print_classification_report(y_true, y_pred, title):
+    print(title)
+    print(classification_report(
+        y_true,
+        y_pred,
+        labels=np.arange(NUM_CLASSES),
+        target_names=AQI_CATEGORIES,
+        zero_division=0
+    ))</pre></details></div></section><section class="panel"><h3>Section 14: Train the CatBoost Model</h3><p>Train the CatBoost multiclass classifier using the training set and validation set for early stopping. The monitoring station and current AQI category are passed as categorical features.</p><div class="output"><pre>0:	learn: 1.2877041	test: 1.3032621	best: 1.3032621 (0)	total: 96.5ms	remaining: 1m 36s
+100:	learn: 0.2971886	test: 0.4164583	best: 0.4163344 (99)	total: 15.9s	remaining: 2m 21s
+200:	learn: 0.2442031	test: 0.4083007	best: 0.4083007 (200)	total: 29.6s	remaining: 1m 57s
+300:	learn: 0.2131157	test: 0.4080579	best: 0.4077478 (287)	total: 38s	remaining: 1m 28s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.4077478005
+bestIteration = 287
+
+Shrink model to first 288 iterations.
+CatBoost training completed.
+</pre><details><summary>Python source</summary><pre>catboost_model = CatBoostClassifier(
+    iterations=1000,
+    learning_rate=0.05,
+    depth=8,
+    loss_function=&quot;MultiClass&quot;,
+    eval_metric=&quot;MultiClass&quot;,
+    random_seed=RANDOM_STATE,
+    verbose=100,
+    early_stopping_rounds=100,
+    allow_writing_files=False
+)
+
+catboost_model.fit(
+    X_train,
+    y_train,
+    cat_features=categorical_features,
+    eval_set=(X_val, y_val),
+    early_stopping_rounds=100,
+    verbose=100
+)
+
+print(&quot;CatBoost training completed.&quot;)</pre></details></div></section><section class="panel"><h3>Section 15: Review CatBoost Training Results</h3><p>Plot training and validation multiclass loss across boosting iterations. A widening gap between the curves can indicate overfitting.</p><div class="output"><img loading="lazy" src="static/chart_30_0.png" alt="Notebook chart"><details><summary>Python source</summary><pre>eval_results = catboost_model.get_evals_result()
+train_loss = eval_results[&quot;learn&quot;][&quot;MultiClass&quot;]
+val_loss = eval_results[&quot;validation&quot;][&quot;MultiClass&quot;]
+
+plt.figure(figsize=(10, 5))
+plt.plot(train_loss, label=&quot;CatBoost training loss&quot;)
+plt.plot(val_loss, label=&quot;CatBoost validation loss&quot;)
+plt.xlabel(&quot;Iteration&quot;)
+plt.ylabel(&quot;MultiClass log loss&quot;)
+plt.title(&quot;CatBoost Training and Validation Loss&quot;)
+plt.legend()
+plt.grid(True)
+plt.tight_layout()
+plt.show()</pre></details></div></section><section class="panel"><h3>Section 16: Generate CatBoost Predictions and Test Metrics</h3><p>Generate predictions and class probabilities for the training, validation, and test sets. Report the final classification metrics on the untouched test set.</p><div class="output"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Accuracy</th>
+      <th>Precision_macro</th>
+      <th>Recall_macro</th>
+      <th>F1_macro</th>
+      <th>Log_Loss</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>CatBoost</th>
+      <td>0.8224</td>
+      <td>0.7892</td>
+      <td>0.7029</td>
+      <td>0.731</td>
+      <td>0.462</td>
+    </tr>
+  </tbody>
+</table><pre>CatBoost test classification report
+                precision    recall  f1-score   support
+
+          Good       0.80      0.44      0.56       110
+      Moderate       0.80      0.88      0.84       677
+     Unhealthy       0.65      0.55      0.60       335
+Very Unhealthy       0.90      0.94      0.92       781
+
+      accuracy                           0.82      1903
+     macro avg       0.79      0.70      0.73      1903
+  weighted avg       0.82      0.82      0.81      1903
+
+</pre><details><summary>Python source</summary><pre>cat_train_pred = np.asarray(catboost_model.predict(X_train)).astype(int).ravel()
+cat_val_pred = np.asarray(catboost_model.predict(X_val)).astype(int).ravel()
+cat_test_pred = np.asarray(catboost_model.predict(X_test)).astype(int).ravel()
+
+cat_train_prob = catboost_model.predict_proba(X_train)
+cat_val_prob = catboost_model.predict_proba(X_val)
+cat_test_prob = catboost_model.predict_proba(X_test)
+
+cat_results = evaluate_classifier(y_test, cat_test_pred, cat_test_prob)
+
+catboost_metrics = pd.DataFrame([cat_results], index=[&quot;CatBoost&quot;])
+display(catboost_metrics.round(4))
+
+print_classification_report(
+    y_test, cat_test_pred, &quot;CatBoost test classification report&quot;
+)</pre></details></div></section><section class="panel"><h3>Section 17: CatBoost Visualizations</h3><p>Visualize the target-category distribution and CatBoost&#x27;s test performance. All model-performance plots in this notebook refer only to CatBoost.</p><div class="output"></div></section><section class="panel"><h3>Section 17.1: Next-Hour AQI Category Distribution</h3><p>Show the number of samples in each next-hour AQI category to inspect class balance before interpreting model performance.</p><div class="output"><img loading="lazy" src="static/chart_35_0.png" alt="Notebook chart"><details><summary>Python source</summary><pre>plt.figure(figsize=(9, 5))
+counts = (
+    pd.Series(y)
+    .map({v: k for k, v in CLASS_MAPPING.items()})
+    .value_counts()
+    .reindex(AQI_CATEGORIES, fill_value=0)
+)
+sns.barplot(x=counts.index, y=counts.values)
+plt.title(&quot;Next-Hour AQI Category Distribution&quot;)
+plt.xlabel(&quot;AQI category&quot;)
+plt.ylabel(&quot;Number of samples&quot;)
+plt.xticks(rotation=15)
+plt.tight_layout()
+plt.show()</pre></details></div></section><section class="panel"><h3>Section 17.2: CatBoost Confusion Matrix</h3><p>Use the test-set confusion matrix to inspect correct classifications and the AQI categories that CatBoost most often confuses.</p><div class="output"><img loading="lazy" src="static/chart_37_0.png" alt="Notebook chart"><details><summary>Python source</summary><pre>cm = confusion_matrix(y_test, cat_test_pred, labels=np.arange(NUM_CLASSES))
+
+plt.figure(figsize=(8, 6))
+sns.heatmap(
+    cm, annot=True, fmt=&quot;d&quot;, cmap=&quot;Blues&quot;,
+    xticklabels=AQI_CATEGORIES,
+    yticklabels=AQI_CATEGORIES
+)
+plt.title(&quot;CatBoost Test Confusion Matrix&quot;)
+plt.xlabel(&quot;Predicted category&quot;)
+plt.ylabel(&quot;Actual category&quot;)
+plt.tight_layout()
+plt.show()</pre></details></div></section><section class="panel"><h3>Section 17.3: CatBoost Classification Metrics</h3><p>Display CatBoost&#x27;s accuracy, macro precision, macro recall, and macro F1-score in one chart. This is a single-model performance summary, not a model comparison.</p><div class="output"><img loading="lazy" src="static/chart_39_0.png" alt="Notebook chart"><details><summary>Python source</summary><pre>metric_plot = catboost_metrics[
+    [&quot;Accuracy&quot;, &quot;Precision_macro&quot;, &quot;Recall_macro&quot;, &quot;F1_macro&quot;]
+].iloc[0]
+
+plt.figure(figsize=(9, 5))
+sns.barplot(x=metric_plot.index, y=metric_plot.values)
+plt.ylim(0, 1)
+plt.title(&quot;CatBoost Test Classification Metrics&quot;)
+plt.ylabel(&quot;Score&quot;)
+plt.xlabel(&quot;Metric&quot;)
+plt.xticks(rotation=15)
+plt.grid(axis=&quot;y&quot;)
+plt.tight_layout()
+plt.show()</pre></details></div></section><section class="panel"><h3>Section 18: Intelligent Early-Warning System</h3><p>Define a dangerous next-hour event as an AQI category of Unhealthy or Very Unhealthy. CatBoost issues a warning when the dangerous-class probability exceeds a validation-selected threshold or the predicted category deteriorates by at least two levels.</p><div class="output"><details><summary>Python source</summary><pre>DANGER_LEVEL = 2
+
+y_val_danger = (y_val &gt;= DANGER_LEVEL).astype(int)
+y_test_danger = (y_test &gt;= DANGER_LEVEL).astype(int)
+
+def danger_probability(probabilities):
+    # Class order: Good, Moderate, Unhealthy, Very Unhealthy.
+    return probabilities[:, 2] + probabilities[:, 3]
+
+def select_warning_threshold(val_probabilities, y_val_binary):
+    scores = danger_probability(val_probabilities)
+    precision, recall, thresholds = precision_recall_curve(
+        y_val_binary, scores
+    )
+
+    if len(thresholds) == 0:
+        return 0.5
+
+    f1_values = (
+        2 * precision[:-1] * recall[:-1] /
+        (precision[:-1] + recall[:-1] + 1e-12)
+    )
+    return float(thresholds[int(np.nanargmax(f1_values))])
+
+def create_warning_decisions(probabilities, current_categories, threshold):
+    predicted_classes = np.argmax(probabilities, axis=1)
+    p_danger = danger_probability(probabilities)
+
+    current = pd.to_numeric(
+        pd.Series(current_categories), errors=&quot;coerce&quot;
+    ).to_numpy()
+
+    probability_rule = p_danger &gt;= threshold
+
+    deterioration_rule = np.zeros(len(predicted_classes), dtype=bool)
+    valid_current = ~np.isnan(current)
+    deterioration_rule[valid_current] = (
+        predicted_classes[valid_current] - current[valid_current] &gt;= 2
+    )
+
+    warning = (probability_rule | deterioration_rule).astype(int)
+    return warning, p_danger, predicted_classes</pre></details></div></section><section class="panel"><h3>Section 19: Generate CatBoost Early-Warning Probabilities</h3><p>Select the warning threshold using validation probabilities only, then apply that threshold to test probabilities. This keeps the test set out of the threshold-selection process.</p><div class="output"><pre>Selected CatBoost warning threshold: 0.4022
+Test warnings issued: 1191
+</pre><details><summary>Python source</summary><pre>cat_threshold = select_warning_threshold(cat_val_prob, y_val_danger)
+
+cat_warnings, cat_danger_prob, cat_warning_classes = create_warning_decisions(
+    cat_test_prob, current_category_test, cat_threshold
+)
+
+print(&quot;Selected CatBoost warning threshold:&quot;, round(cat_threshold, 4))
+print(&quot;Test warnings issued:&quot;, int(cat_warnings.sum()))</pre></details></div></section><section class="panel"><h3>Confusion Matrix For Early Warning Probabilities</h3><p></p><div class="output"><img loading="lazy" src="static/chart_45_0.png" alt="Notebook chart"><pre>Confusion Matrix:
+[[ 663  124]
+ [  49 1067]]
+</pre><details><summary>Python source</summary><pre>from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay
+import matplotlib.pyplot as plt
+
+# Actual and predicted warning labels
+y_true = np.asarray(y_test_danger).ravel()
+y_pred = np.asarray(cat_warnings).ravel()
+
+# Generate confusion matrix
+cm = confusion_matrix(y_true, y_pred, labels=[0, 1])
+
+# Display confusion matrix
+disp = ConfusionMatrixDisplay(
+    confusion_matrix=cm,
+    display_labels=[&quot;No Warning&quot;, &quot;Warning&quot;]
+)
+
+disp.plot(cmap=&quot;Blues&quot;, values_format=&quot;d&quot;)
+
+plt.title(&quot;CatBoost Early-Warning Confusion Matrix&quot;)
+plt.tight_layout()
+plt.show()
+
+print(&quot;Confusion Matrix:&quot;)
+print(cm)</pre></details></div></section><section class="panel"><h3>Section 20: Calculate CatBoost Early-Warning Metrics</h3><p>Evaluate warning accuracy, precision, recall, and F1-score on the test set. Also report false alarms and missed dangerous events.</p><div class="output"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>CatBoost</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Warning_Accuracy</th>
+      <td>0.9091</td>
+    </tr>
+    <tr>
+      <th>Warning_Precision</th>
+      <td>0.8959</td>
+    </tr>
+    <tr>
+      <th>Warning_Recall</th>
+      <td>0.9561</td>
+    </tr>
+    <tr>
+      <th>Warning_F1</th>
+      <td>0.9250</td>
+    </tr>
+    <tr>
+      <th>Warnings_Issued</th>
+      <td>1191.0000</td>
+    </tr>
+    <tr>
+      <th>Actual_Danger_Events</th>
+      <td>1116.0000</td>
+    </tr>
+    <tr>
+      <th>False_Alarms</th>
+      <td>124.0000</td>
+    </tr>
+    <tr>
+      <th>Missed_Dangerous_Events</th>
+      <td>49.0000</td>
+    </tr>
+  </tbody>
+</table><img loading="lazy" src="static/chart_47_1.png" alt="Notebook chart"><details><summary>Python source</summary><pre>cat_warning_metrics = {
+    &quot;Warning_Accuracy&quot;: accuracy_score(y_test_danger, cat_warnings),
+    &quot;Warning_Precision&quot;: precision_score(
+        y_test_danger, cat_warnings, zero_division=0
+    ),
+    &quot;Warning_Recall&quot;: recall_score(
+        y_test_danger, cat_warnings, zero_division=0
+    ),
+    &quot;Warning_F1&quot;: f1_score(
+        y_test_danger, cat_warnings, zero_division=0
+    ),
+    &quot;Warnings_Issued&quot;: int(cat_warnings.sum()),
+    &quot;Actual_Danger_Events&quot;: int(y_test_danger.sum()),
+    &quot;False_Alarms&quot;: int(((cat_warnings == 1) &amp; (y_test_danger == 0)).sum()),
+    &quot;Missed_Dangerous_Events&quot;: int(((cat_warnings == 0) &amp; (y_test_danger == 1)).sum())
+}
+
+cat_warning_metrics_df = pd.DataFrame(
+    [cat_warning_metrics], index=[&quot;CatBoost&quot;]
+)
+display(cat_warning_metrics_df.T.round(4))
+
+warning_score_names = [
+    &quot;Warning_Accuracy&quot;, &quot;Warning_Precision&quot;,
+    &quot;Warning_Recall&quot;, &quot;Warning_F1&quot;
+]
+plt.figure(figsize=(9, 5))
+sns.barplot(
+    x=warning_score_names,
+    y=[cat_warning_metrics[name] for name in warning_score_names]
+)
+plt.ylim(0, 1)
+plt.title(&quot;CatBoost Early-Warning Performance&quot;)
+plt.ylabel(&quot;Score&quot;)
+plt.xlabel(&quot;Metric&quot;)
+plt.xticks(rotation=15)
+plt.grid(axis=&quot;y&quot;)
+plt.tight_layout()
+plt.show()</pre></details></div></section><section class="panel"><h3>Section 21: Display CatBoost Early-Warning Examples</h3><p>Show sample test predictions with their current AQI, actual next-hour category, predicted category, dangerous-event probability, and warning decision.</p><div class="output"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Location</th>
+      <th>Current_AQI</th>
+      <th>Actual_Next_Hour</th>
+      <th>Predicted_Next_Hour</th>
+      <th>Danger_Probability</th>
+      <th>Warning</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>CDA</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>0.600318</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>CDA</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>0.564983</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>CDA</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>0.655271</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>CDA</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>0.742330</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>CDA</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>0.803621</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>CDA</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>0.802250</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>CDA</td>
+      <td>Unhealthy</td>
+      <td>Moderate</td>
+      <td>Unhealthy</td>
+      <td>0.723708</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>CDA</td>
+      <td>Moderate</td>
+      <td>Moderate</td>
+      <td>Moderate</td>
+      <td>0.247989</td>
+      <td>NO WARNING</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>CDA</td>
+      <td>Moderate</td>
+      <td>Moderate</td>
+      <td>Moderate</td>
+      <td>0.353268</td>
+      <td>NO WARNING</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>CDA</td>
+      <td>Moderate</td>
+      <td>Moderate</td>
+      <td>Moderate</td>
+      <td>0.323093</td>
+      <td>NO WARNING</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>CDA</td>
+      <td>Moderate</td>
+      <td>Very Unhealthy</td>
+      <td>Unhealthy</td>
+      <td>0.611213</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>CDA</td>
+      <td>Very Unhealthy</td>
+      <td>Very Unhealthy</td>
+      <td>Very Unhealthy</td>
+      <td>0.996576</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>12</th>
+      <td>CDA</td>
+      <td>Very Unhealthy</td>
+      <td>Very Unhealthy</td>
+      <td>Very Unhealthy</td>
+      <td>0.997788</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>13</th>
+      <td>CDA</td>
+      <td>Very Unhealthy</td>
+      <td>Very Unhealthy</td>
+      <td>Very Unhealthy</td>
+      <td>0.998345</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>14</th>
+      <td>CDA</td>
+      <td>Very Unhealthy</td>
+      <td>Very Unhealthy</td>
+      <td>Very Unhealthy</td>
+      <td>0.998341</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>15</th>
+      <td>CDA</td>
+      <td>Very Unhealthy</td>
+      <td>Very Unhealthy</td>
+      <td>Very Unhealthy</td>
+      <td>0.997625</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>16</th>
+      <td>TV Center</td>
+      <td>Moderate</td>
+      <td>Moderate</td>
+      <td>Moderate</td>
+      <td>0.238729</td>
+      <td>NO WARNING</td>
+    </tr>
+    <tr>
+      <th>17</th>
+      <td>TV Center</td>
+      <td>Moderate</td>
+      <td>Unhealthy</td>
+      <td>Moderate</td>
+      <td>0.238124</td>
+      <td>NO WARNING</td>
+    </tr>
+    <tr>
+      <th>18</th>
+      <td>TV Center</td>
+      <td>Unhealthy</td>
+      <td>Moderate</td>
+      <td>Unhealthy</td>
+      <td>0.614667</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <th>19</th>
+      <td>TV Center</td>
+      <td>Moderate</td>
+      <td>Moderate</td>
+      <td>Moderate</td>
+      <td>0.339517</td>
+      <td>NO WARNING</td>
+    </tr>
+  </tbody>
+</table><details><summary>Python source</summary><pre>inverse_mapping = {v: k for k, v in CLASS_MAPPING.items()}
+
+warning_examples = pd.DataFrame({
+    &quot;Location&quot;: X_test[&quot;Location&quot;].reset_index(drop=True),
+    &quot;Current_AQI&quot;: X_test[&quot;Current_AQI&quot;].reset_index(drop=True),
+    &quot;Actual_Next_Hour&quot;: pd.Series(y_test).map(inverse_mapping),
+    &quot;Predicted_Next_Hour&quot;: pd.Series(cat_warning_classes).map(inverse_mapping),
+    &quot;Danger_Probability&quot;: cat_danger_prob,
+    &quot;Warning&quot;: np.where(cat_warnings == 1, &quot;WARNING&quot;, &quot;NO WARNING&quot;)
+})
+
+display(warning_examples.head(20))</pre></details></div></section><section class="panel"><h3>Section 22: Evaluate CatBoost Performance by Monitoring Station</h3><p>Calculate classification and warning metrics separately for each station. This helps identify whether CatBoost performs consistently across monitoring locations.</p><div class="output"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Station</th>
+      <th>Test_Records</th>
+      <th>Accuracy</th>
+      <th>Macro_Precision</th>
+      <th>Macro_Recall</th>
+      <th>Macro_F1</th>
+      <th>Warning_Precision</th>
+      <th>Warning_Recall</th>
+      <th>Warning_F1</th>
+      <th>False_Alarms</th>
+      <th>Missed_Dangerous_Events</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>Rajshahi</td>
+      <td>138</td>
+      <td>0.9130</td>
+      <td>0.8818</td>
+      <td>0.8762</td>
+      <td>0.8754</td>
+      <td>1.0000</td>
+      <td>0.9905</td>
+      <td>0.9952</td>
+      <td>0</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>Cumilla</td>
+      <td>138</td>
+      <td>0.8768</td>
+      <td>0.8826</td>
+      <td>0.8179</td>
+      <td>0.8434</td>
+      <td>0.9014</td>
+      <td>0.9846</td>
+      <td>0.9412</td>
+      <td>7</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>Savar</td>
+      <td>138</td>
+      <td>0.8768</td>
+      <td>0.9082</td>
+      <td>0.8157</td>
+      <td>0.8432</td>
+      <td>0.9907</td>
+      <td>1.0000</td>
+      <td>0.9953</td>
+      <td>1</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>Barishal</td>
+      <td>138</td>
+      <td>0.8696</td>
+      <td>0.7684</td>
+      <td>0.7213</td>
+      <td>0.7020</td>
+      <td>0.8506</td>
+      <td>1.0000</td>
+      <td>0.9193</td>
+      <td>13</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>Sylhet</td>
+      <td>69</td>
+      <td>0.8116</td>
+      <td>0.6236</td>
+      <td>0.6305</td>
+      <td>0.6270</td>
+      <td>0.9167</td>
+      <td>0.8462</td>
+      <td>0.8800</td>
+      <td>1</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>CDA</td>
+      <td>131</td>
+      <td>0.9008</td>
+      <td>0.6230</td>
+      <td>0.6230</td>
+      <td>0.6230</td>
+      <td>0.9381</td>
+      <td>0.9815</td>
+      <td>0.9593</td>
+      <td>7</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>Mymensingh</td>
+      <td>116</td>
+      <td>0.7586</td>
+      <td>0.5994</td>
+      <td>0.6474</td>
+      <td>0.6121</td>
+      <td>0.8923</td>
+      <td>1.0000</td>
+      <td>0.9431</td>
+      <td>7</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>Narsingdi</td>
+      <td>138</td>
+      <td>0.7971</td>
+      <td>0.5822</td>
+      <td>0.5872</td>
+      <td>0.5814</td>
+      <td>0.8519</td>
+      <td>0.8364</td>
+      <td>0.8440</td>
+      <td>8</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>Darussalam</td>
+      <td>138</td>
+      <td>0.7754</td>
+      <td>0.5481</td>
+      <td>0.5561</td>
+      <td>0.5457</td>
+      <td>0.9320</td>
+      <td>0.9231</td>
+      <td>0.9275</td>
+      <td>7</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>Gazipur</td>
+      <td>138</td>
+      <td>0.8551</td>
+      <td>0.6113</td>
+      <td>0.5422</td>
+      <td>0.5437</td>
+      <td>0.9397</td>
+      <td>0.9909</td>
+      <td>0.9646</td>
+      <td>7</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>Khulna</td>
+      <td>138</td>
+      <td>0.8116</td>
+      <td>0.5137</td>
+      <td>0.5231</td>
+      <td>0.5170</td>
+      <td>0.9400</td>
+      <td>0.9592</td>
+      <td>0.9495</td>
+      <td>6</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>BARC</td>
+      <td>138</td>
+      <td>0.7391</td>
+      <td>0.5089</td>
+      <td>0.5126</td>
+      <td>0.5095</td>
+      <td>0.8120</td>
+      <td>0.9558</td>
+      <td>0.8780</td>
+      <td>25</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <th>12</th>
+      <td>Rangpur</td>
+      <td>138</td>
+      <td>0.8913</td>
+      <td>0.5102</td>
+      <td>0.5100</td>
+      <td>0.5085</td>
+      <td>0.8621</td>
+      <td>0.9259</td>
+      <td>0.8929</td>
+      <td>8</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <th>13</th>
+      <td>TV Station</td>
+      <td>69</td>
+      <td>0.7681</td>
+      <td>0.4599</td>
+      <td>0.4298</td>
+      <td>0.4422</td>
+      <td>0.7647</td>
+      <td>0.7647</td>
+      <td>0.7647</td>
+      <td>4</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <th>14</th>
+      <td>TV Center</td>
+      <td>69</td>
+      <td>0.7391</td>
+      <td>0.4242</td>
+      <td>0.4205</td>
+      <td>0.4205</td>
+      <td>0.7059</td>
+      <td>0.7500</td>
+      <td>0.7273</td>
+      <td>5</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <th>15</th>
+      <td>DoE</td>
+      <td>69</td>
+      <td>0.5652</td>
+      <td>0.3872</td>
+      <td>0.4154</td>
+      <td>0.3867</td>
+      <td>0.4706</td>
+      <td>0.8000</td>
+      <td>0.5926</td>
+      <td>18</td>
+      <td>4</td>
+    </tr>
+  </tbody>
+</table><pre>Number of evaluated stations: 16
+</pre><details><summary>Python source</summary><pre>station_names = X_test[&quot;Location&quot;].reset_index(drop=True).astype(str)
+y_true_station = np.asarray(y_test)
+y_pred_station = np.asarray(cat_test_pred).ravel()
+warning_true_station = (y_true_station &gt;= DANGER_LEVEL).astype(int)
+warning_pred_station = np.asarray(cat_warnings).astype(int)
+
+station_results = []
+
+for station in sorted(station_names.unique()):
+    mask = (station_names == station).to_numpy()
+
+    y_true_station_part = y_true_station[mask]
+    y_pred_station_part = y_pred_station[mask]
+    actual_warning = warning_true_station[mask]
+    predicted_warning = warning_pred_station[mask]
+
+    station_results.append({
+        &quot;Station&quot;: station,
+        &quot;Test_Records&quot;: int(mask.sum()),
+        &quot;Accuracy&quot;: accuracy_score(y_true_station_part, y_pred_station_part),
+        &quot;Macro_Precision&quot;: precision_score(
+            y_true_station_part, y_pred_station_part,
+            labels=np.arange(NUM_CLASSES), average=&quot;macro&quot;, zero_division=0
+        ),
+        &quot;Macro_Recall&quot;: recall_score(
+            y_true_station_part, y_pred_station_part,
+            labels=np.arange(NUM_CLASSES), average=&quot;macro&quot;, zero_division=0
+        ),
+        &quot;Macro_F1&quot;: f1_score(
+            y_true_station_part, y_pred_station_part,
+            labels=np.arange(NUM_CLASSES), average=&quot;macro&quot;, zero_division=0
+        ),
+        &quot;Warning_Precision&quot;: precision_score(
+            actual_warning, predicted_warning, zero_division=0
+        ),
+        &quot;Warning_Recall&quot;: recall_score(
+            actual_warning, predicted_warning, zero_division=0
+        ),
+        &quot;Warning_F1&quot;: f1_score(
+            actual_warning, predicted_warning, zero_division=0
+        ),
+        &quot;False_Alarms&quot;: int(
+            ((predicted_warning == 1) &amp; (actual_warning == 0)).sum()
+        ),
+        &quot;Missed_Dangerous_Events&quot;: int(
+            ((predicted_warning == 0) &amp; (actual_warning == 1)).sum()
+        )
+    })
+
+station_performance = pd.DataFrame(station_results).sort_values(
+    &quot;Macro_F1&quot;, ascending=False
+).reset_index(drop=True)
+
+display(station_performance.round(4))
+print(&quot;Number of evaluated stations:&quot;, station_performance[&quot;Station&quot;].nunique())</pre></details></div></section><section class="panel"><h3>Section 23: CatBoost Category-Level Classification Report</h3><p>Display precision, recall, F1-score, and support for each AQI category. This provides a more detailed view than overall accuracy alone.</p><div class="output"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>precision</th>
+      <th>recall</th>
+      <th>f1-score</th>
+      <th>support</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Good</th>
+      <td>0.8000</td>
+      <td>0.4364</td>
+      <td>0.5647</td>
+      <td>110.0</td>
+    </tr>
+    <tr>
+      <th>Moderate</th>
+      <td>0.8013</td>
+      <td>0.8818</td>
+      <td>0.8397</td>
+      <td>677.0</td>
+    </tr>
+    <tr>
+      <th>Unhealthy</th>
+      <td>0.6537</td>
+      <td>0.5522</td>
+      <td>0.5987</td>
+      <td>335.0</td>
+    </tr>
+    <tr>
+      <th>Very Unhealthy</th>
+      <td>0.9018</td>
+      <td>0.9411</td>
+      <td>0.9211</td>
+      <td>781.0</td>
+    </tr>
+  </tbody>
+</table><details><summary>Python source</summary><pre>cat_report = classification_report(
+    y_test,
+    cat_test_pred,
+    labels=np.arange(NUM_CLASSES),
+    target_names=AQI_CATEGORIES,
+    output_dict=True,
+    zero_division=0
+)
+
+category_performance = pd.DataFrame(cat_report).T.loc[
+    AQI_CATEGORIES, [&quot;precision&quot;, &quot;recall&quot;, &quot;f1-score&quot;, &quot;support&quot;]
+]
+display(category_performance.round(4))</pre></details></div></section><section class="panel"><h3>Section 24: CatBoost Feature Importance</h3><p>Rank the features by CatBoost&#x27;s importance scores and visualize the most influential predictors. Feature importance describes model reliance, not causation.</p><div class="output"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Feature</th>
+      <th>Importance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>6</th>
+      <td>PM2.5</td>
+      <td>19.520127</td>
+    </tr>
+    <tr>
+      <th>36</th>
+      <td>Current_AQI</td>
+      <td>15.161624</td>
+    </tr>
+    <tr>
+      <th>35</th>
+      <td>Location</td>
+      <td>6.051356</td>
+    </tr>
+    <tr>
+      <th>16</th>
+      <td>Hour</td>
+      <td>4.979714</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>PM10</td>
+      <td>4.644831</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>Temperature</td>
+      <td>4.498374</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>WindSpeed</td>
+      <td>4.157650</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>SolarRadiation</td>
+      <td>3.922701</td>
+    </tr>
+    <tr>
+      <th>0</th>
+      <td>SO2</td>
+      <td>3.689642</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>CO</td>
+      <td>3.523534</td>
+    </tr>
+    <tr>
+      <th>14</th>
+      <td>WindDirection_sin</td>
+      <td>3.461179</td>
+    </tr>
+    <tr>
+      <th>12</th>
+      <td>Pressure</td>
+      <td>3.345165</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>O3</td>
+      <td>3.283668</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>NO2</td>
+      <td>3.106879</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>NOX</td>
+      <td>2.544905</td>
+    </tr>
+    <tr>
+      <th>13</th>
+      <td>Rainfall</td>
+      <td>2.389902</td>
+    </tr>
+    <tr>
+      <th>15</th>
+      <td>WindDirection_cos</td>
+      <td>2.321570</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>RelativeHumidity</td>
+      <td>2.313397</td>
+    </tr>
+    <tr>
+      <th>17</th>
+      <td>Month</td>
+      <td>2.050912</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>NO</td>
+      <td>1.928950</td>
+    </tr>
+  </tbody>
+</table><img loading="lazy" src="static/chart_55_1.png" alt="Notebook chart"><details><summary>Python source</summary><pre>feature_importance = pd.DataFrame({
+    &quot;Feature&quot;: feature_columns,
+    &quot;Importance&quot;: catboost_model.feature_importances_
+}).sort_values(&quot;Importance&quot;, ascending=False)
+
+display(feature_importance.head(20))
+
+plt.figure(figsize=(10, 7))
+sns.barplot(
+    data=feature_importance.head(15),
+    x=&quot;Importance&quot;,
+    y=&quot;Feature&quot;
+)
+plt.title(&quot;Top 15 CatBoost Feature Importances&quot;)
+plt.tight_layout()
+plt.show()</pre></details></div></section><section class="panel"><h3>25. Manual Input and Next-Hour AQI Prediction</h3><p>This section allows users to enter air-quality and meteorological measurements manually and obtain a next-hour AQI prediction using the trained CatBoost model. The input features are prepared using the same feature structure and training-based preprocessing used during model development.</p><div class="output"><pre>
+========== MANUAL AIR QUALITY INPUT ==========
+
+Enter monitoring station/location: Dhaka
+Enter SO2 concentration (SO2): 12.5
+Enter NO concentration (NO): 8.2
+Enter NO2 concentration (NO2): 18.6
+Enter NOX concentration (NOX): 26.8
+Enter CO concentration (CO): 0.75
+Enter O3 concentration (O3): 32.4
+Enter PM2.5 concentration (PM2.5): 85
+Enter PM10 concentration (PM10): 112
+Enter Wind speed (WindSpeed): 2.5
+Enter Wind direction (0-360 degrees) (WindDirection): 180
+Enter Temperature (Temperature): 29.5
+Enter Relative humidity (RelativeHumidity): 72
+Enter Solar radiation (SolarRadiation): 350
+Enter Atmospheric pressure (Pressure): 1008
+Enter Rainfall (Rainfall): 0
+
+Enter date and time (YYYY-MM-DD HH:MM): 2024-12-10 14:00
+
+Enter the current AQI category.
+Use one of the categories defined in Section 8.
+Current AQI category: Unhealthy
+
+========== PREDICTION RESULT ==========
+Monitoring Station: Dhaka
+Input Date and Time: 2024-12-10 14:00:00
+Predicted Next-Hour AQI Category: 3
+
+Prediction Probabilities:
+</pre><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>AQI Category</th>
+      <th>Prediction Probability (%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>3</td>
+      <td>66.391326</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>2</td>
+      <td>24.378722</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>1</td>
+      <td>8.213821</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>0</td>
+      <td>1.016132</td>
+    </tr>
+  </tbody>
+</table><details><summary>Python source</summary><pre>import numpy as np
+import pandas as pd
+
+def manual_aqi_prediction():
+
+    print(&quot;\n========== MANUAL AIR QUALITY INPUT ==========\n&quot;)
+
+    # Collect manual input
+    location = input(&quot;Enter monitoring station/location: &quot;)
+
+    input_data = {}
+
+    # Numerical measurements
+    manual_features = {
+        &quot;SO2&quot;: &quot;SO2 concentration&quot;,
+        &quot;NO&quot;: &quot;NO concentration&quot;,
+        &quot;NO2&quot;: &quot;NO2 concentration&quot;,
+        &quot;NOX&quot;: &quot;NOX concentration&quot;,
+        &quot;CO&quot;: &quot;CO concentration&quot;,
+        &quot;O3&quot;: &quot;O3 concentration&quot;,
+        &quot;PM2.5&quot;: &quot;PM2.5 concentration&quot;,
+        &quot;PM10&quot;: &quot;PM10 concentration&quot;,
+        &quot;WindSpeed&quot;: &quot;Wind speed&quot;,
+        &quot;WindDirection&quot;: &quot;Wind direction (0-360 degrees)&quot;,
+        &quot;Temperature&quot;: &quot;Temperature&quot;,
+        &quot;RelativeHumidity&quot;: &quot;Relative humidity&quot;,
+        &quot;SolarRadiation&quot;: &quot;Solar radiation&quot;,
+        &quot;Pressure&quot;: &quot;Atmospheric pressure&quot;,
+        &quot;Rainfall&quot;: &quot;Rainfall&quot;
+    }
+
+    for feature, description in manual_features.items():
+        value = float(input(f&quot;Enter {description} ({feature}): &quot;))
+        input_data[feature] = value
+
+    # Current date and time
+    input_datetime = pd.Timestamp(
+        input(&quot;\nEnter date and time (YYYY-MM-DD HH:MM): &quot;)
+    )
+
+    # Create input dataframe
+    manual_df = pd.DataFrame([input_data])
+
+    # Add location and time information
+    manual_df[&quot;Location&quot;] = location
+    manual_df[&quot;DateTime&quot;] = input_datetime
+
+    # Time-based features
+    manual_df[&quot;Hour&quot;] = input_datetime.hour
+    manual_df[&quot;Day&quot;] = input_datetime.day
+    manual_df[&quot;Month&quot;] = input_datetime.month
+    manual_df[&quot;Year&quot;] = input_datetime.year
+    manual_df[&quot;DayOfWeek&quot;] = input_datetime.dayofweek
+
+    # Encode wind direction using sine and cosine
+    wind_direction_rad = np.radians(
+        manual_df[&quot;WindDirection&quot;]
+    )
+
+    manual_df[&quot;WindDirection_sin&quot;] = np.sin(wind_direction_rad)
+    manual_df[&quot;WindDirection_cos&quot;] = np.cos(wind_direction_rad)
+
+    # Remove original wind direction if the model uses encoded features
+    manual_df.drop(
+        columns=[&quot;WindDirection&quot;],
+        errors=&quot;ignore&quot;,
+        inplace=True
+    )
+
+    # Add current AQI category.
+    # Enter the category using the labels defined in Section 8.
+    print(&quot;\nEnter the current AQI category.&quot;)
+    print(&quot;Use one of the categories defined in Section 8.&quot;)
+
+    current_aqi = input(&quot;Current AQI category: &quot;)
+    manual_df[&quot;Current_AQI&quot;] = current_aqi
+
+    # Prepare features in exactly the same order as training
+    manual_X = manual_df.reindex(
+        columns=X_train.columns
+    )
+
+    # Use training data medians for any unavailable numerical features
+    for column in manual_X.columns:
+
+        if manual_X[column].isnull().any():
+
+            if column in X_train.select_dtypes(
+                include=np.number
+            ).columns:
+
+                manual_X[column] = manual_X[column].fillna(
+                    X_train[column].median()
+                )
+
+            else:
+                manual_X[column] = manual_X[column].fillna(
+                    X_train[column].mode()[0]
+                )
+
+    # Apply the same numerical scaling used during training.
+    # This assumes the scaler from Section 12 is named &#x27;scaler&#x27;.
+    numeric_columns = manual_X.select_dtypes(
+        include=np.number
+    ).columns
+
+    manual_X[numeric_columns] = scaler.transform(
+        manual_X[numeric_columns]
+    )
+
+    # Predict next-hour AQI category
+    prediction = catboost_model.predict(manual_X)
+
+    predicted_category = prediction[0]
+
+    if isinstance(predicted_category, np.ndarray):
+        predicted_category = predicted_category[0]
+
+    print(&quot;\n========== PREDICTION RESULT ==========&quot;)
+    print(&quot;Monitoring Station:&quot;, location)
+    print(&quot;Input Date and Time:&quot;, input_datetime)
+    print(&quot;Predicted Next-Hour AQI Category:&quot;, predicted_category)
+
+    # Display prediction probabilities, if supported
+    if hasattr(catboost_model, &quot;predict_proba&quot;):
+
+        probabilities = catboost_model.predict_proba(manual_X)[0]
+
+        probability_df = pd.DataFrame({
+            &quot;AQI Category&quot;: catboost_model.classes_,
+            &quot;Prediction Probability (%)&quot;: probabilities * 100
+        })
+
+        print(&quot;\nPrediction Probabilities:&quot;)
+        display(
+            probability_df.sort_values(
+                by=&quot;Prediction Probability (%)&quot;,
+                ascending=False
+            ).reset_index(drop=True)
+        )
+
+
+# Run manual prediction
+manual_aqi_prediction()</pre></details></div></section><section class="panel"><h3>Section 26: Save Project Outputs and the CatBoost Model</h3><p>Export CatBoost metrics, early-warning results, station-wise performance, category-level performance, feature importance, the trained model, scaler, and training-derived imputation values.</p><div class="output"><pre>Saved files:
+catboost_air_quality.cbm
+catboost_category_performance.csv
+catboost_classification_metrics.csv
+catboost_early_warning_metrics.csv
+catboost_feature_importance.csv
+catboost_station_wise_performance.csv
+catboost_warning_examples.csv
+class_mapping.pkl
+feature_configuration.pkl
+global_training_medians.pkl
+numeric_standard_scaler.pkl
+rainfall_station_month_medians.pkl
+station_training_medians.pkl
+</pre><details><summary>Python source</summary><pre>OUTPUT_DIR = &quot;/content/air_quality_outputs&quot;
+os.makedirs(OUTPUT_DIR, exist_ok=True)
+
+catboost_metrics.to_csv(
+    os.path.join(OUTPUT_DIR, &quot;catboost_classification_metrics.csv&quot;)
+)
+cat_warning_metrics_df.to_csv(
+    os.path.join(OUTPUT_DIR, &quot;catboost_early_warning_metrics.csv&quot;)
+)
+station_performance.to_csv(
+    os.path.join(OUTPUT_DIR, &quot;catboost_station_wise_performance.csv&quot;),
+    index=False
+)
+category_performance.to_csv(
+    os.path.join(OUTPUT_DIR, &quot;catboost_category_performance.csv&quot;)
+)
+feature_importance.to_csv(
+    os.path.join(OUTPUT_DIR, &quot;catboost_feature_importance.csv&quot;),
+    index=False
+)
+warning_examples.to_csv(
+    os.path.join(OUTPUT_DIR, &quot;catboost_warning_examples.csv&quot;),
+    index=False
+)
+
+catboost_model.save_model(
+    os.path.join(OUTPUT_DIR, &quot;catboost_air_quality.cbm&quot;)
+)
+
+joblib.dump(scaler, os.path.join(OUTPUT_DIR, &quot;numeric_standard_scaler.pkl&quot;))
+joblib.dump(global_medians, os.path.join(OUTPUT_DIR, &quot;global_training_medians.pkl&quot;))
+joblib.dump(station_medians, os.path.join(OUTPUT_DIR, &quot;station_training_medians.pkl&quot;))
+joblib.dump(rainfall_station_month, os.path.join(OUTPUT_DIR, &quot;rainfall_station_month_medians.pkl&quot;))
+joblib.dump(CLASS_MAPPING, os.path.join(OUTPUT_DIR, &quot;class_mapping.pkl&quot;))
+joblib.dump(
+    {
+        &quot;numeric_features&quot;: numeric_features,
+        &quot;categorical_features&quot;: categorical_features,
+        &quot;interpolation_features&quot;: interpolation_features,
+        &quot;feature_columns&quot;: feature_columns
+    },
+    os.path.join(OUTPUT_DIR, &quot;feature_configuration.pkl&quot;)
+)
+
+print(&quot;Saved files:&quot;)
+for filename in sorted(os.listdir(OUTPUT_DIR)):
+    print(filename)</pre></details></div></section>

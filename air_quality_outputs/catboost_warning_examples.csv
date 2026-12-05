@@ -1,0 +1,1904 @@
+Location,Current_AQI,Actual_Next_Hour,Predicted_Next_Hour,Danger_Probability,Warning
+CDA,Unhealthy,Unhealthy,Unhealthy,0.6003180789658981,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.5649833477953307,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.6552711746913361,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.7423298872568171,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.8036209449612217,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.8022502431142343,WARNING
+CDA,Unhealthy,Moderate,Unhealthy,0.7237076937876463,WARNING
+CDA,Moderate,Moderate,Moderate,0.24798877725582247,NO WARNING
+CDA,Moderate,Moderate,Moderate,0.35326759868706986,NO WARNING
+CDA,Moderate,Moderate,Moderate,0.3230931591422815,NO WARNING
+CDA,Moderate,Very Unhealthy,Unhealthy,0.6112134456776062,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9965760813109075,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9977880376652676,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983454071123337,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983410148662357,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9976250012898056,WARNING
+TV Center,Moderate,Moderate,Moderate,0.23872946740322545,NO WARNING
+TV Center,Moderate,Unhealthy,Moderate,0.23812376879170527,NO WARNING
+TV Center,Unhealthy,Moderate,Unhealthy,0.6146672113742995,WARNING
+TV Center,Moderate,Moderate,Moderate,0.33951671175157516,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.1737598025358116,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.23201263160446242,NO WARNING
+TV Center,Moderate,Good,Moderate,0.1317283102322212,NO WARNING
+TV Center,Good,Moderate,Moderate,0.07584190234043503,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.13631827101375163,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.1388896990730759,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.07990672927471007,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.07868897945084596,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.08233317854533316,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.11051605948573483,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.1481795272441246,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.15265231780137073,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.14610429467242997,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.1261322985379599,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.12649707052472878,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.1750703208862299,NO WARNING
+TV Center,Moderate,Unhealthy,Moderate,0.239889311153324,NO WARNING
+TV Center,Unhealthy,Very Unhealthy,Unhealthy,0.8810469481721925,WARNING
+TV Center,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9811037929928774,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9881403538851441,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9974441399073876,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9972312040785972,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9966498985650499,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.995213564900513,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9944216212765634,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.992927208888205,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9971842042552559,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9973807856183078,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9963476474002011,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9952684633879786,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9922164204567343,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9889065499617176,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.991028617161264,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9917060659220776,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9922857944321891,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9932292519975046,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9954276141773777,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.996002618656131,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9974864256380453,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9969120775908428,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.997985837996755,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9978189707022185,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982781180690843,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9984517508857866,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987002548577275,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985620512251911,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983859297533665,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985119976034506,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986643013903271,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983036946007114,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9990066492786039,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9991729106584293,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989448230561859,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989643899026751,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9981547300096721,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982385639624572,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983138806746585,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983951449193592,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9984751450643814,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9965645140039157,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.997423875087285,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985273844424085,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986559515051021,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989071265901324,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.999161283847273,WARNING
+TV Center,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9745887927415416,WARNING
+TV Center,Very Unhealthy,Unhealthy,Very Unhealthy,0.9805249613577596,WARNING
+TV Center,Unhealthy,Very Unhealthy,Unhealthy,0.8472972058667236,WARNING
+TV Center,Very Unhealthy,Unhealthy,Very Unhealthy,0.983781013572583,WARNING
+TV Center,Unhealthy,Moderate,Unhealthy,0.5972346248894995,WARNING
+TV Center,Moderate,Moderate,Moderate,0.1744595874545512,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.19980684174400018,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.17103957964133043,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.08050923567984408,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.14417112157735998,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.18174184455736397,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.19671403089822723,NO WARNING
+TV Center,Moderate,Good,Moderate,0.08186435580358085,NO WARNING
+TV Center,Good,Moderate,Moderate,0.030289648956977167,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.08013978043628382,NO WARNING
+TV Center,Moderate,Good,Moderate,0.08434963840522523,NO WARNING
+TV Center,Good,Good,Moderate,0.03546099027143619,NO WARNING
+TV Center,Good,Moderate,Moderate,0.03638648647257569,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.14030136827785958,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.3284138229327485,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.3599441245270204,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.2593774666571304,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.12686244395423021,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.45821863443511024,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9901467505203176,WARNING
+Narsingdi,Moderate,Unhealthy,Moderate,0.2733649589426121,NO WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9904885970879531,WARNING
+Narsingdi,Unhealthy,Very Unhealthy,Unhealthy,0.7237859502606662,WARNING
+Rangpur,Very Unhealthy,Unhealthy,Very Unhealthy,0.9884331431545522,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9649415267050839,WARNING
+Rangpur,Unhealthy,Very Unhealthy,Unhealthy,0.7893037851928166,WARNING
+Narsingdi,Very Unhealthy,Unhealthy,Very Unhealthy,0.9715701142050418,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9716603112982523,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.7987247390803296,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9826244617275195,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.7408647642493358,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9622539927687909,WARNING
+Narsingdi,Unhealthy,Very Unhealthy,Unhealthy,0.8070673278893629,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9825970774223546,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9788702251627391,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9832756667171947,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9872990742641261,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9838051447328238,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9836332435082487,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.984225116914059,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9844812043413734,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9884223540775064,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9843564819377386,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9937889807926615,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9851804067493254,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9899746593914154,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9864355202161479,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9856016142690714,WARNING
+Narsingdi,Very Unhealthy,Unhealthy,Very Unhealthy,0.9879591473238889,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9823290504283266,WARNING
+Narsingdi,Unhealthy,Unhealthy,Very Unhealthy,0.8830262865502418,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9765219079465752,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.7684262366165434,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9727623761222064,WARNING
+Narsingdi,Unhealthy,Moderate,Unhealthy,0.7560759400657573,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9791080688883919,WARNING
+Narsingdi,Moderate,Unhealthy,Unhealthy,0.6608488721421,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9750982907948305,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.7247252350059161,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9832128016943307,WARNING
+Narsingdi,Unhealthy,Unhealthy,Very Unhealthy,0.8838497675718411,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9766665951106843,WARNING
+Narsingdi,Unhealthy,Very Unhealthy,Very Unhealthy,0.9152440956399217,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9872113524235093,WARNING
+Darussalam,Moderate,Moderate,Moderate,0.316043549008184,NO WARNING
+Darussalam,Moderate,Unhealthy,Moderate,0.21540926515603842,NO WARNING
+Darussalam,Unhealthy,Moderate,Moderate,0.35383223809379727,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.20788056377574604,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.07184692083351125,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.08414893299665849,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.0835921105820147,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.32597642441931574,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.15276192529145857,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.4813800958018865,WARNING
+Darussalam,Moderate,Moderate,Moderate,0.10900168060602781,NO WARNING
+Darussalam,Moderate,Unhealthy,Moderate,0.16931759375950192,NO WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.5928449838710416,WARNING
+Darussalam,Unhealthy,Unhealthy,Moderate,0.3901305384558745,NO WARNING
+Darussalam,Unhealthy,Moderate,Moderate,0.568148879965231,WARNING
+Darussalam,Moderate,Moderate,Moderate,0.07938056584736904,NO WARNING
+Darussalam,Moderate,Unhealthy,Moderate,0.13746873568169032,NO WARNING
+Darussalam,Unhealthy,Moderate,Unhealthy,0.5674014554793231,WARNING
+Darussalam,Moderate,Unhealthy,Moderate,0.09647790860573985,NO WARNING
+Darussalam,Unhealthy,Moderate,Moderate,0.43517393431512563,WARNING
+Darussalam,Moderate,Moderate,Moderate,0.3436614363086715,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.24700605036055975,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.3698881587728016,NO WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.6880872046955774,WARNING
+CDA,Unhealthy,Very Unhealthy,Moderate,0.48317802022480616,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9800464535449639,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9823866986646105,WARNING
+CDA,Very Unhealthy,Unhealthy,Very Unhealthy,0.971034641819742,WARNING
+CDA,Unhealthy,Very Unhealthy,Unhealthy,0.738600323406227,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9919696614369178,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9920143150625862,WARNING
+CDA,Very Unhealthy,Unhealthy,Very Unhealthy,0.9765231224263622,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.791997130145796,WARNING
+CDA,Unhealthy,Moderate,Unhealthy,0.7338987016957046,WARNING
+CDA,Moderate,Moderate,Moderate,0.28360262621454213,NO WARNING
+CDA,Moderate,Moderate,Moderate,0.15727186974333002,NO WARNING
+CDA,Moderate,Moderate,Moderate,0.2607950400674065,NO WARNING
+CDA,Moderate,Moderate,Moderate,0.30831597316482473,NO WARNING
+CDA,Moderate,Moderate,Moderate,0.44041827563708835,WARNING
+CDA,Moderate,Unhealthy,Moderate,0.48071774396365186,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.8780599343823499,WARNING
+CDA,Unhealthy,Very Unhealthy,Very Unhealthy,0.9020888424973958,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9915873952572651,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9854470225397238,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9819757905882257,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9914208561192037,WARNING
+TV Center,Unhealthy,Unhealthy,Unhealthy,0.7120850390669236,WARNING
+TV Center,Unhealthy,Moderate,Moderate,0.5250415584776362,WARNING
+TV Center,Moderate,Moderate,Moderate,0.1540390492684903,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.11526360327554575,NO WARNING
+TV Center,Moderate,Unhealthy,Moderate,0.12270589503647052,NO WARNING
+TV Center,Unhealthy,Unhealthy,Moderate,0.5262724971673944,WARNING
+TV Center,Unhealthy,Moderate,Unhealthy,0.6070930688214244,WARNING
+TV Center,Moderate,Moderate,Moderate,0.3136578308650017,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.22691198229398465,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.14798513685769302,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.15862732189318607,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.1407359547404609,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.10502807824729145,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.06810321572902203,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.12754841128526007,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.12924943418311957,NO WARNING
+TV Center,Moderate,Moderate,Moderate,0.08762471684698024,NO WARNING
+TV Center,Moderate,Unhealthy,Moderate,0.27022579982003725,NO WARNING
+TV Center,Unhealthy,Moderate,Unhealthy,0.6165664342453414,WARNING
+TV Center,Moderate,Unhealthy,Unhealthy,0.6012924452713079,WARNING
+TV Center,Unhealthy,Unhealthy,Unhealthy,0.8407505327649404,WARNING
+TV Center,Unhealthy,Unhealthy,Unhealthy,0.8213375524782458,WARNING
+TV Center,Unhealthy,Very Unhealthy,Unhealthy,0.8736580034354968,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9535242975454481,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9593118558032837,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9492149894023085,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9476025969660347,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9715965047558706,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9494328273668224,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9589318719479223,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9656381336948092,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9763470163133362,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9745727992454636,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9784189854585656,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.980797635112749,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9767214259680725,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9728559977065256,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9706438790411892,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.966587602162176,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9647488140188862,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9652694399926289,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9708969183557156,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.979671491685106,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9862334803178552,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9833325057831174,WARNING
+Rangpur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9887160912364323,WARNING
+Gazipur,Unhealthy,Unhealthy,Very Unhealthy,0.7013752621441178,WARNING
+Gazipur,Unhealthy,Unhealthy,Very Unhealthy,0.7093752217728921,WARNING
+Gazipur,Unhealthy,Unhealthy,Moderate,0.5192999151520914,WARNING
+Gazipur,Unhealthy,Very Unhealthy,Unhealthy,0.7204927347603132,WARNING
+Gazipur,Very Unhealthy,Unhealthy,Very Unhealthy,0.9631450608943877,WARNING
+Gazipur,Unhealthy,Very Unhealthy,Very Unhealthy,0.757056715574124,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9734024415107173,WARNING
+Gazipur,Very Unhealthy,Unhealthy,Very Unhealthy,0.9714374707771666,WARNING
+Gazipur,Unhealthy,Very Unhealthy,Very Unhealthy,0.7387649919863983,WARNING
+Gazipur,Very Unhealthy,Unhealthy,Very Unhealthy,0.9740565615321536,WARNING
+Gazipur,Unhealthy,Moderate,Very Unhealthy,0.9351129051518112,WARNING
+Gazipur,Moderate,Moderate,Moderate,0.2685778796565845,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.4895311549597151,WARNING
+Gazipur,Moderate,Moderate,Moderate,0.3213359901500511,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.386849638223833,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.16493594581816273,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.29070520298435654,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.4918867358857058,WARNING
+Gazipur,Moderate,Moderate,Moderate,0.26002951677928,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.4171485248668721,WARNING
+Gazipur,Moderate,Moderate,Moderate,0.24683816457397945,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.4566139146086431,WARNING
+Gazipur,Moderate,Moderate,Moderate,0.43478946369779664,WARNING
+Cumilla,Moderate,Good,Moderate,0.09839913442805867,NO WARNING
+Cumilla,Good,Good,Good,0.044198284325800835,NO WARNING
+Cumilla,Good,Good,Good,0.03969388493275018,NO WARNING
+Cumilla,Good,Good,Good,0.035495309281146484,NO WARNING
+Cumilla,Good,Good,Good,0.026412802291836266,NO WARNING
+Cumilla,Good,Good,Good,0.03037171781511903,NO WARNING
+Cumilla,Good,Good,Good,0.0353706055277988,NO WARNING
+Cumilla,Good,Good,Good,0.030665380622455576,NO WARNING
+Cumilla,Good,Good,Moderate,0.04463528827845943,NO WARNING
+Cumilla,Good,Moderate,Moderate,0.04405400975243983,NO WARNING
+Cumilla,Moderate,Good,Moderate,0.08357843151255762,NO WARNING
+Cumilla,Good,Moderate,Moderate,0.031142628838616276,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.14580781383008742,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.12914560687940496,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.05945532454691869,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.07831022610308634,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.08815004010272673,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.1648967948677302,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.2855214310454056,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.4415256267025482,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.22544445491841916,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.16354015805128475,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.1669678921315617,NO WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9646470755135158,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9818322442083321,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9846295722153978,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9932013053722111,WARNING
+CDA,Very Unhealthy,Unhealthy,Very Unhealthy,0.9714273516664357,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9899269588068427,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.7424707639002572,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9915605659267335,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.7073631538391781,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9912184253224758,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.7957867168253396,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.992763197871479,WARNING
+CDA,Unhealthy,Moderate,Unhealthy,0.7738955717170724,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9911863193368486,WARNING
+CDA,Moderate,Moderate,Moderate,0.4219698244406449,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9919881931370097,WARNING
+CDA,Moderate,Moderate,Moderate,0.32433266792274895,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9934765276877544,WARNING
+CDA,Moderate,Moderate,Moderate,0.3738342503181066,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9932092003547727,WARNING
+CDA,Moderate,Unhealthy,Moderate,0.2930260138985337,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9924394869090614,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.8650437844955297,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9920655745072238,WARNING
+CDA,Unhealthy,Unhealthy,Unhealthy,0.8695648088942235,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.988098934984557,WARNING
+CDA,Unhealthy,Moderate,Unhealthy,0.6288127079566381,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9885719929239056,WARNING
+CDA,Moderate,Moderate,Moderate,0.16372955921580923,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9892607700665591,WARNING
+CDA,Moderate,Moderate,Moderate,0.11729669794052208,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9897721165472001,WARNING
+CDA,Moderate,Moderate,Moderate,0.07120772641790014,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9852043211144093,WARNING
+CDA,Moderate,Moderate,Moderate,0.08067930964890269,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9902576796737742,WARNING
+CDA,Moderate,Moderate,Moderate,0.1263976164259457,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9791543474172844,WARNING
+CDA,Moderate,Moderate,Moderate,0.41131465483535756,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9923908028026222,WARNING
+CDA,Moderate,Moderate,Moderate,0.17931682237102836,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9821165898749203,WARNING
+CDA,Moderate,Moderate,Moderate,0.314406671304656,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9918923405826419,WARNING
+CDA,Moderate,Unhealthy,Moderate,0.36697759111809114,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9904023894239413,WARNING
+Barishal,Moderate,Moderate,Moderate,0.4138561563158111,WARNING
+Barishal,Moderate,Moderate,Moderate,0.29406793160490075,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.2905596378031477,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.3712014994336479,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.3327801854826716,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.31820122863693134,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.14035178076236823,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.20075737481029654,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.16796697752887244,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.17001101129836155,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.16354083432448518,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.2078537752789674,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.25689020180427663,NO WARNING
+Barishal,Moderate,Unhealthy,Moderate,0.4036359526953159,WARNING
+Barishal,Unhealthy,Moderate,Unhealthy,0.6115588504465057,WARNING
+Barishal,Moderate,Moderate,Moderate,0.3909991460476285,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.49539369785483467,WARNING
+Barishal,Moderate,Moderate,Unhealthy,0.5268548760041857,WARNING
+Barishal,Moderate,Moderate,Unhealthy,0.5217552115698493,WARNING
+Barishal,Moderate,Moderate,Unhealthy,0.5399412085001953,WARNING
+Barishal,Moderate,Unhealthy,Unhealthy,0.6588746870619504,WARNING
+Barishal,Unhealthy,Unhealthy,Unhealthy,0.8509762866874981,WARNING
+Barishal,Unhealthy,Unhealthy,Unhealthy,0.8327322734989333,WARNING
+Narsingdi,Moderate,Unhealthy,Moderate,0.13098792963640118,NO WARNING
+Narsingdi,Unhealthy,Moderate,Moderate,0.4570727391190808,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.22500173873005397,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.0627722480052645,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.05797398055590243,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.059648926178286085,NO WARNING
+Narsingdi,Moderate,Good,Moderate,0.04851300761382728,NO WARNING
+Narsingdi,Good,Good,Moderate,0.01837656077276242,NO WARNING
+Narsingdi,Good,Moderate,Moderate,0.016539122991048146,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.03367939438289415,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.037148154861618814,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.028278951316601696,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.026517069654292676,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.036564457924101096,NO WARNING
+Narsingdi,Moderate,Good,Moderate,0.03129464527896067,NO WARNING
+Narsingdi,Good,Good,Moderate,0.019201221036952244,NO WARNING
+Narsingdi,Good,Good,Moderate,0.02004936772429666,NO WARNING
+Narsingdi,Good,Good,Moderate,0.02599396381189177,NO WARNING
+Narsingdi,Good,Moderate,Moderate,0.027309992585768886,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.058140355619297715,NO WARNING
+Narsingdi,Moderate,Very Unhealthy,Moderate,0.15534876822677482,NO WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.975339809634874,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9720786967254129,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.6005450789984086,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.5472207930672176,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.7053745660694208,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.7471743051039667,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.7674947852086338,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8427186752846354,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8191332097852176,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.7010837695753116,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8121722514594392,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8976073597021714,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8750646483017697,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8685833863821977,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8998164673509557,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8803005164914431,WARNING
+Savar,Unhealthy,Very Unhealthy,Unhealthy,0.90419313079086,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Unhealthy,0.9759392606255526,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.981433547628975,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9787619362079492,WARNING
+Savar,Very Unhealthy,Unhealthy,Very Unhealthy,0.9827875886436207,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8564027495525814,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8750839872790317,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.9189722800833264,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.9013662510353484,WARNING
+BARC,Unhealthy,Unhealthy,Moderate,0.5379211361514393,WARNING
+DoE,Good,Good,Good,0.08363374176931399,NO WARNING
+BARC,Unhealthy,Moderate,Unhealthy,0.7412131241718716,WARNING
+DoE,Good,Moderate,Good,0.06981293188117156,NO WARNING
+BARC,Moderate,Moderate,Moderate,0.4637034726031181,WARNING
+DoE,Moderate,Very Unhealthy,Moderate,0.1220469906255825,NO WARNING
+BARC,Moderate,Moderate,Moderate,0.4800802577433505,WARNING
+DoE,Very Unhealthy,Moderate,Very Unhealthy,0.9623241652099688,WARNING
+BARC,Moderate,Unhealthy,Moderate,0.39080076908427647,NO WARNING
+DoE,Moderate,Moderate,Moderate,0.2012283566894994,NO WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.7693914507410509,WARNING
+DoE,Moderate,Moderate,Moderate,0.10822932500079378,NO WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.6603735976823658,WARNING
+DoE,Moderate,Moderate,Moderate,0.14025455318260655,NO WARNING
+BARC,Unhealthy,Unhealthy,Moderate,0.5825336551934246,WARNING
+DoE,Moderate,Moderate,Moderate,0.1838190657915693,NO WARNING
+BARC,Unhealthy,Moderate,Moderate,0.6385523289740522,WARNING
+DoE,Moderate,Moderate,Moderate,0.20258888099311542,NO WARNING
+BARC,Moderate,Moderate,Moderate,0.41889199438905145,WARNING
+DoE,Moderate,Moderate,Moderate,0.07581479264972335,NO WARNING
+BARC,Moderate,Unhealthy,Moderate,0.36296984353413697,NO WARNING
+DoE,Moderate,Moderate,Moderate,0.08173424630472959,NO WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.5835025560605593,WARNING
+DoE,Moderate,Moderate,Moderate,0.07978395098429088,NO WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.7377647424375806,WARNING
+DoE,Moderate,Good,Moderate,0.07784312297714915,NO WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.8333767287103615,WARNING
+DoE,Good,Moderate,Good,0.07858101300203783,NO WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.574047068291851,WARNING
+DoE,Moderate,Moderate,Moderate,0.09283247471796999,NO WARNING
+BARC,Unhealthy,Moderate,Unhealthy,0.7766782377178798,WARNING
+DoE,Moderate,Moderate,Moderate,0.1094256451315215,NO WARNING
+BARC,Moderate,Moderate,Moderate,0.49529539355832347,WARNING
+DoE,Moderate,Good,Moderate,0.10453091330176557,NO WARNING
+BARC,Moderate,Unhealthy,Moderate,0.14369484801924187,NO WARNING
+DoE,Good,Moderate,Good,0.10681184158244028,NO WARNING
+BARC,Unhealthy,Moderate,Very Unhealthy,0.9121834524260206,WARNING
+DoE,Moderate,Moderate,Moderate,0.18454160529107422,NO WARNING
+BARC,Moderate,Unhealthy,Unhealthy,0.5543644382489247,WARNING
+DoE,Moderate,Moderate,Moderate,0.15722994201253562,NO WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.6411414114953656,WARNING
+DoE,Moderate,Moderate,Moderate,0.22080653405863143,NO WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.8060491280819548,WARNING
+DoE,Moderate,Moderate,Moderate,0.15473606818589658,NO WARNING
+BARC,Unhealthy,Moderate,Unhealthy,0.6695371883314811,WARNING
+DoE,Moderate,Good,Moderate,0.1606193235379294,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.07811785330774543,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.08536064431348533,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.0799228539943869,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.08018670446349851,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.07373651273094962,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.0749331575108558,NO WARNING
+Rangpur,Moderate,Good,Moderate,0.06581643212514213,NO WARNING
+Rangpur,Good,Good,Moderate,0.021469107923109375,NO WARNING
+Rangpur,Good,Moderate,Moderate,0.025034095397058614,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.06876613223626643,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.0696528224272689,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.0640708257314111,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.06632993501532237,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.055645369047609694,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.05213374257645307,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.09234169013847096,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.12531978715812095,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.17778673496099723,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.1868651808226409,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.13696188228049103,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.17813958699728552,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.253910907563954,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.24813306619946277,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.33563202057122393,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.1344819624248907,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.12691621651532753,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.11068973245535102,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.0929299555877489,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.1253848604209608,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.10016962706554682,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.20204500727432287,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.4753731851069819,WARNING
+Savar,Moderate,Unhealthy,Moderate,0.49900202570358465,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.7516588005741647,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.7898524621412499,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8865465905314638,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8406837122760455,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8637085071719723,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.9267276755047116,WARNING
+Savar,Unhealthy,Unhealthy,Very Unhealthy,0.9102211841482569,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.9077369479983346,WARNING
+Savar,Unhealthy,Unhealthy,Very Unhealthy,0.9338086701580945,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.7660507357410434,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.7919730051820864,WARNING
+Savar,Unhealthy,Very Unhealthy,Very Unhealthy,0.8485696001027674,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9621798121746578,WARNING
+BARC,Unhealthy,Moderate,Moderate,0.5126121349974758,WARNING
+BARC,Moderate,Moderate,Moderate,0.47742962446633963,WARNING
+BARC,Moderate,Unhealthy,Moderate,0.41123656923248997,WARNING
+BARC,Unhealthy,Unhealthy,Moderate,0.4896497374307014,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.6680631498769679,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.7053666047285714,WARNING
+BARC,Unhealthy,Moderate,Unhealthy,0.7039768176941748,WARNING
+BARC,Moderate,Moderate,Moderate,0.4585785043340006,WARNING
+BARC,Moderate,Moderate,Moderate,0.43938556552706654,WARNING
+BARC,Moderate,Moderate,Unhealthy,0.5889554329421997,WARNING
+BARC,Moderate,Moderate,Moderate,0.5277941876944796,WARNING
+BARC,Moderate,Unhealthy,Moderate,0.4649398079772763,WARNING
+BARC,Unhealthy,Moderate,Moderate,0.4690335327072801,WARNING
+BARC,Moderate,Unhealthy,Moderate,0.44591230279390637,WARNING
+BARC,Unhealthy,Unhealthy,Moderate,0.48069657579781905,WARNING
+BARC,Unhealthy,Moderate,Unhealthy,0.608404528234561,WARNING
+BARC,Moderate,Unhealthy,Unhealthy,0.5588784423239912,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.7367530519885745,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.7987707905355974,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.7677609660213407,WARNING
+BARC,Unhealthy,Very Unhealthy,Unhealthy,0.853587216633324,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9728372021154832,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.972167865540484,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.18330992398087026,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.2578602874890527,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.3291144483888695,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.2791685792772448,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.2795597237506222,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.2149936514718996,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.14235100068494394,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.10556568657805868,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.1409841407004127,NO WARNING
+Cumilla,Moderate,Unhealthy,Moderate,0.4871346786428148,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.8834243438641768,WARNING
+Cumilla,Unhealthy,Very Unhealthy,Unhealthy,0.9062387904836564,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9834856147402262,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.98708735899845,WARNING
+Cumilla,Very Unhealthy,Unhealthy,Very Unhealthy,0.9850925335904173,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.8638092281208073,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.7337108695054588,WARNING
+Cumilla,Unhealthy,Moderate,Moderate,0.5663340801466973,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.30208820111407486,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.1673782055935702,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.10858392536885249,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.12600872289306828,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.15612885006354,NO WARNING
+Darussalam,Very Unhealthy,Moderate,Very Unhealthy,0.9380206785052293,WARNING
+Darussalam,Moderate,Moderate,Moderate,0.1465940269241708,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.12257783619129325,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.15214153343029319,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.09280943834049632,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.10629641209245222,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.20694779698940938,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.12358206913658651,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.19446161232308734,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.10264185712080555,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.21134797415399803,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.16718543227709343,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.14264928231607404,NO WARNING
+Darussalam,Moderate,Moderate,Moderate,0.14569451310971826,NO WARNING
+Darussalam,Moderate,Unhealthy,Unhealthy,0.5318905525482935,WARNING
+Darussalam,Unhealthy,Moderate,Unhealthy,0.766009808612862,WARNING
+Darussalam,Moderate,Unhealthy,Moderate,0.36179845962158386,NO WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.8361160031938312,WARNING
+Darussalam,Unhealthy,Very Unhealthy,Unhealthy,0.8664577095520823,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9912660531889413,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9971049794537885,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.997551057077748,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9973251676287402,WARNING
+Barishal,Unhealthy,Unhealthy,Moderate,0.5140801373271225,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9897451207197201,WARNING
+Barishal,Unhealthy,Moderate,Unhealthy,0.7134758481001141,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9916701793414143,WARNING
+Barishal,Moderate,Moderate,Moderate,0.4540694579412417,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9901319693558489,WARNING
+Barishal,Moderate,Moderate,Moderate,0.2745915895676611,NO WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9932595682470708,WARNING
+Barishal,Moderate,Moderate,Unhealthy,0.5470486552975237,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9929005934842591,WARNING
+Barishal,Moderate,Moderate,Moderate,0.2760324080785431,NO WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9939309879888512,WARNING
+Barishal,Moderate,Moderate,Moderate,0.3805647169125749,NO WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9929157426898383,WARNING
+Barishal,Moderate,Moderate,Unhealthy,0.5448355017092741,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9963773288311635,WARNING
+Barishal,Moderate,Moderate,Unhealthy,0.5369162161177675,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9970563166567272,WARNING
+Barishal,Moderate,Moderate,Moderate,0.49925362178292876,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9975767458579438,WARNING
+Barishal,Moderate,Moderate,Unhealthy,0.5537997986600757,WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.997110887750545,WARNING
+Barishal,Moderate,Good,Moderate,0.21771159267933335,NO WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.996763924101675,WARNING
+Barishal,Good,Good,Good,0.018110802527112956,NO WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9978522046272312,WARNING
+Barishal,Good,Good,Moderate,0.01874100517509487,NO WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9975706321668284,WARNING
+Barishal,Good,Good,Moderate,0.0190866235846465,NO WARNING
+Mymensingh,Very Unhealthy,Unhealthy,Very Unhealthy,0.996865455219793,WARNING
+Barishal,Good,Moderate,Moderate,0.020829268362217393,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Very Unhealthy,0.8818487490595885,WARNING
+Barishal,Moderate,Good,Moderate,0.08267301872372654,NO WARNING
+Mymensingh,Unhealthy,Moderate,Very Unhealthy,0.8853064991713587,WARNING
+Barishal,Good,Good,Good,0.020585262264029944,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.5025893564423212,WARNING
+Barishal,Good,Moderate,Moderate,0.025000665702798797,NO WARNING
+Mymensingh,Moderate,Unhealthy,Moderate,0.5088628947140923,WARNING
+Barishal,Moderate,Moderate,Moderate,0.11600922205821167,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.8754813869610576,WARNING
+Barishal,Moderate,Moderate,Moderate,0.09134082464939473,NO WARNING
+Mymensingh,Unhealthy,Very Unhealthy,Very Unhealthy,0.8994690874434387,WARNING
+Barishal,Moderate,Moderate,Moderate,0.12550249104516173,NO WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9949294265870966,WARNING
+Barishal,Moderate,Moderate,Moderate,0.12406331508757748,NO WARNING
+Mymensingh,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9967552709025473,WARNING
+Gazipur,Moderate,Moderate,Moderate,0.1609062055504061,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.21918058578679522,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.07725845085998215,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.07386124452257299,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.07628928186684643,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.08156362772056333,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.08158787723159028,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.08088963199609699,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.10467433189856963,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.1617516232670954,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.16140873357513344,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.08714268624516655,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.24667323858047474,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.42782637937419865,WARNING
+Gazipur,Moderate,Unhealthy,Moderate,0.4064129771160506,WARNING
+Gazipur,Unhealthy,Unhealthy,Unhealthy,0.7255694306356039,WARNING
+Gazipur,Unhealthy,Unhealthy,Unhealthy,0.7221204440114988,WARNING
+Gazipur,Unhealthy,Unhealthy,Very Unhealthy,0.8064954326828571,WARNING
+Gazipur,Unhealthy,Unhealthy,Very Unhealthy,0.798299788951145,WARNING
+Gazipur,Unhealthy,Unhealthy,Unhealthy,0.7792642978329025,WARNING
+Gazipur,Unhealthy,Unhealthy,Unhealthy,0.6991970843834545,WARNING
+Gazipur,Unhealthy,Unhealthy,Unhealthy,0.6983654396642357,WARNING
+Gazipur,Unhealthy,Unhealthy,Moderate,0.5554710398643619,WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.07479137512397765,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.05937209087034191,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.09024641452308974,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.05252844233348443,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.037643074520838364,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.04180410053849965,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.059838703587914155,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.0543694362777177,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.055789848059099076,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.05563116159460037,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.12310932437733957,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.0914125151371698,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.10547502107138017,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.1230876182978774,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.27345022735955,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.1876784420937345,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.2824964747252813,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.14220233239886476,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.1464614675561559,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.07301430142676686,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.055003975139952234,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.06502179132018931,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.06176485105507451,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.05805852491093124,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.11747396042624746,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.08087075811104462,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.07321633736445787,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.07635609103033865,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.07820420821506835,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.049052790156596734,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.05123888304593437,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.07971028093369142,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.07687625118548568,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.10731960459910961,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.08168880158746028,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.07105931477743091,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.06074321605356092,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.06285358729201958,NO WARNING
+Khulna,Moderate,Good,Moderate,0.06237387946958724,NO WARNING
+Khulna,Good,Good,Moderate,0.02831267746133309,NO WARNING
+Khulna,Good,Moderate,Moderate,0.03187320882418613,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.07330907704690086,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.13379280901861446,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.13678710097403488,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.28163609473402823,NO WARNING
+Khulna,Moderate,Good,Moderate,0.13060924094174864,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.982731887975979,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9918621151665732,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9933714759526275,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9921444500910783,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9913767002966878,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9888795459246122,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9937331600569038,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.990130578732512,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9928312292220074,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9906422871284274,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.98908719675045,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9869024632998897,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9888712799580068,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9909338310593743,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9909357983742364,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9750002643098009,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9917943475422096,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9933883910440101,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9922153157592882,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9914891656654461,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9917969219436513,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9925225559039914,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9928131199169388,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9932764701861864,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9928243718019715,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9965824656936668,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9958851267346364,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9967064231411026,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9979082634696981,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9969432570184066,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9981928389944993,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9969286838295485,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982281201990177,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9969110453170122,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982033974415626,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9969735799589047,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986198418872129,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9980405142821536,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987849672023538,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9977748592420909,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985183533105656,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9981017057620765,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985377201965274,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9980470537886971,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985534274142762,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9979627164527195,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987848341685013,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9970434359261175,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986275490345479,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.997666639719143,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985512187493487,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9976132717193192,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9981220530945573,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9932898976717986,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9945465893749955,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9940989290486449,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9967494858216142,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9928063551903648,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9972395942290073,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9957545137393741,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9981517162531885,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9965917877229384,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985680968415646,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9979660377355468,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9988130106808814,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.99788932998494,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986934209659919,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9978510678495197,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998670632808593,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.965573747429691,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9772737255736775,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9843627458431914,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9777047719929388,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9557704632726701,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9864821099745031,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9927561739777476,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9962842162212497,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9958634686713481,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9932517483345494,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9910461894304429,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9855215336921581,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9813362158153079,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9775826842403696,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9725843700593118,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9863450149290333,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9904333168030633,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9936815066533512,WARNING
+Savar,Very Unhealthy,Unhealthy,Very Unhealthy,0.9798899858583334,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.824527005819571,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.7262530070634818,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.8092339133602363,WARNING
+Savar,Unhealthy,Unhealthy,Very Unhealthy,0.7987206403147906,WARNING
+Cumilla,Very Unhealthy,Moderate,Very Unhealthy,0.9641453716428015,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.08584981007920485,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.15156902416042242,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.08650185254109427,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.3137462409789627,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.17712869922993033,NO WARNING
+Cumilla,Moderate,Unhealthy,Moderate,0.15279764448912656,NO WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.7761186580946295,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.6920155163427496,WARNING
+Cumilla,Unhealthy,Very Unhealthy,Unhealthy,0.8654522134651211,WARNING
+Cumilla,Very Unhealthy,Unhealthy,Very Unhealthy,0.9734572099648938,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.8063412284406686,WARNING
+Cumilla,Unhealthy,Moderate,Unhealthy,0.8530734140807651,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.3119808331878632,NO WARNING
+Cumilla,Moderate,Unhealthy,Moderate,0.4405436378165911,WARNING
+Cumilla,Unhealthy,Moderate,Unhealthy,0.6854076592803955,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.2531790337525209,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.3150995265387283,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.17558291815599775,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.11311242462692302,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.21346523261943628,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.3944937269048662,NO WARNING
+Cumilla,Moderate,Moderate,Moderate,0.4824397919184622,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.98894074117452,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9959815963315949,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9960966467655085,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9953036349432896,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9948941013141345,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9953412245188298,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9938867472001677,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9944666866037087,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9940689589385994,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9952980914103681,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9964793786784157,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.995990498409207,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9969194969812134,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9969230777116951,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9963767032127561,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9966505546427654,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9970212658352245,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9967993201261703,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9960778536586564,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9949564374670249,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9939356719492326,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9963015029565495,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.996906410177473,WARNING
+Barishal,Moderate,Good,Moderate,0.10495150646737864,NO WARNING
+Barishal,Good,Good,Moderate,0.026102566597446614,NO WARNING
+Barishal,Good,Good,Good,0.02644269301390534,NO WARNING
+Barishal,Good,Good,Good,0.025165474253550476,NO WARNING
+Barishal,Good,Good,Good,0.024998092769397587,NO WARNING
+Barishal,Good,Good,Good,0.02459660368240614,NO WARNING
+Barishal,Good,Good,Moderate,0.023409167611196956,NO WARNING
+Barishal,Good,Moderate,Moderate,0.025122655519780095,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.15268888235135672,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.17565635069017985,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.09564491459089441,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.1281588002879692,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.15332977909158205,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.12131680158893102,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.21613350016731028,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.21739230473939433,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.15192235364139647,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.16486693704503408,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.17842255377449198,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.12428270324451178,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.11747946770357444,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.1579299671516985,NO WARNING
+Barishal,Moderate,Moderate,Moderate,0.16934706365042984,NO WARNING
+DoE,Unhealthy,Moderate,Very Unhealthy,0.8363359591208053,WARNING
+DoE,Moderate,Moderate,Moderate,0.4983719481348365,WARNING
+DoE,Moderate,Unhealthy,Moderate,0.20236144833240652,NO WARNING
+DoE,Unhealthy,Unhealthy,Unhealthy,0.6371058684114205,WARNING
+DoE,Unhealthy,Moderate,Unhealthy,0.6103281197312165,WARNING
+DoE,Moderate,Unhealthy,Moderate,0.35582700894109226,NO WARNING
+DoE,Unhealthy,Unhealthy,Moderate,0.5956131588141245,WARNING
+DoE,Unhealthy,Moderate,Unhealthy,0.8059698559761792,WARNING
+DoE,Moderate,Moderate,Moderate,0.27817521833744,NO WARNING
+DoE,Moderate,Moderate,Moderate,0.33212219103458296,NO WARNING
+DoE,Moderate,Unhealthy,Moderate,0.39099716873881357,NO WARNING
+DoE,Unhealthy,Unhealthy,Unhealthy,0.7671433714950783,WARNING
+DoE,Unhealthy,Unhealthy,Unhealthy,0.7121474045291376,WARNING
+DoE,Unhealthy,Unhealthy,Very Unhealthy,0.8683960711376957,WARNING
+DoE,Unhealthy,Very Unhealthy,Unhealthy,0.8248534525519016,WARNING
+DoE,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9762814398279884,WARNING
+DoE,Very Unhealthy,Unhealthy,Very Unhealthy,0.9928792011441919,WARNING
+DoE,Unhealthy,Unhealthy,Very Unhealthy,0.906627535206562,WARNING
+DoE,Unhealthy,Unhealthy,Unhealthy,0.7858800635770322,WARNING
+DoE,Unhealthy,Moderate,Very Unhealthy,0.8552249735885766,WARNING
+DoE,Moderate,Unhealthy,Unhealthy,0.6319016244056613,WARNING
+DoE,Unhealthy,Moderate,Very Unhealthy,0.8759845955655843,WARNING
+DoE,Moderate,Moderate,Moderate,0.533122351884183,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.6786361642167682,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.731955178254782,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.7581109601853842,WARNING
+Narsingdi,Unhealthy,Moderate,Unhealthy,0.7345397475223668,WARNING
+Narsingdi,Moderate,Unhealthy,Moderate,0.29502102916302664,NO WARNING
+Narsingdi,Unhealthy,Unhealthy,Moderate,0.4522074348634306,WARNING
+Narsingdi,Unhealthy,Very Unhealthy,Unhealthy,0.7596273910451163,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9669213336738738,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9856384874815002,WARNING
+Narsingdi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9742752283829711,WARNING
+Narsingdi,Very Unhealthy,Unhealthy,Very Unhealthy,0.9729196113701373,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.8988682921437139,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.8520624577758976,WARNING
+Narsingdi,Unhealthy,Moderate,Unhealthy,0.8684734630161312,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.35563521743389365,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.08775050067857904,NO WARNING
+Narsingdi,Moderate,Unhealthy,Moderate,0.30539542168222783,NO WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.8455648397123167,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.819702712065095,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.7533418716414177,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.7905533060617449,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.8037506579945306,WARNING
+Narsingdi,Unhealthy,Very Unhealthy,Very Unhealthy,0.873871565742332,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9954926881668846,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9973153352407521,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9975341019568836,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9976683884150273,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9976459714789895,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.995875659854431,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9969731891090972,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983568652430956,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985988271947269,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983552050820023,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9980838962966525,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9977057009489894,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9947119711173148,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9979213421200135,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9978544524237732,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982087910852124,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982124115436983,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986028807311564,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983212607027446,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.997771567524285,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9979119605111577,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9979535926860613,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982112844787516,WARNING
+DoE,Moderate,Moderate,Moderate,0.2584437797859766,NO WARNING
+DoE,Moderate,Moderate,Moderate,0.30610966407967377,NO WARNING
+DoE,Moderate,Moderate,Moderate,0.24251350076944872,NO WARNING
+DoE,Moderate,Moderate,Moderate,0.23287124261699785,NO WARNING
+DoE,Moderate,Moderate,Moderate,0.41853436454641135,WARNING
+DoE,Moderate,Moderate,Moderate,0.27599905620415066,NO WARNING
+DoE,Moderate,Moderate,Moderate,0.38438260506405375,NO WARNING
+DoE,Moderate,Moderate,Unhealthy,0.5530219276220146,WARNING
+DoE,Moderate,Moderate,Moderate,0.42122621929092374,WARNING
+DoE,Moderate,Moderate,Moderate,0.336732699119355,NO WARNING
+DoE,Moderate,Moderate,Moderate,0.2861179872344699,NO WARNING
+DoE,Moderate,Moderate,Unhealthy,0.5686937124660388,WARNING
+DoE,Moderate,Moderate,Moderate,0.42105367239273805,WARNING
+DoE,Moderate,Unhealthy,Moderate,0.513137579556425,WARNING
+DoE,Unhealthy,Unhealthy,Unhealthy,0.8122084753541342,WARNING
+DoE,Unhealthy,Moderate,Unhealthy,0.668704122266582,WARNING
+DoE,Moderate,Moderate,Moderate,0.47027063911914435,WARNING
+DoE,Moderate,Unhealthy,Unhealthy,0.5638982093515277,WARNING
+DoE,Unhealthy,Unhealthy,Very Unhealthy,0.7759047893264222,WARNING
+DoE,Unhealthy,Moderate,Unhealthy,0.7819680993356952,WARNING
+DoE,Moderate,Moderate,Unhealthy,0.6023654074410387,WARNING
+DoE,Moderate,Unhealthy,Moderate,0.5177022462872884,WARNING
+DoE,Unhealthy,Moderate,Unhealthy,0.8012966250037552,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9877095330282989,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.993359997544422,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9933440050466714,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9931508275578995,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9935919686122185,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9935485403286363,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9933469972676372,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9944255372892389,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9940385347555774,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.99469451321367,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9944184778973906,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9937855016253088,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9912677808946393,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9919447568807069,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9882649231373912,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9888280401973377,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9771825679647932,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9708441332897826,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.965933947409485,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9807468808885951,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9767887623015111,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9913800907239136,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9884625681675729,WARNING
+Rangpur,Moderate,Unhealthy,Moderate,0.41865858916177057,WARNING
+Rangpur,Unhealthy,Unhealthy,Moderate,0.5360938233156805,WARNING
+Rangpur,Unhealthy,Moderate,Unhealthy,0.625128620259314,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.3469247575456318,NO WARNING
+Rangpur,Moderate,Unhealthy,Moderate,0.24055501459226056,NO WARNING
+Rangpur,Unhealthy,Moderate,Moderate,0.5131274201372341,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.28864743200704257,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.2650690784882578,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.28976979864547825,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.14732431119822054,NO WARNING
+Rangpur,Moderate,Unhealthy,Moderate,0.15080905475983036,NO WARNING
+Rangpur,Unhealthy,Moderate,Unhealthy,0.5781638451971067,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.17093737118727348,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.20458850405874687,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.2105499356183136,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.15797852054155462,NO WARNING
+Rangpur,Moderate,Unhealthy,Moderate,0.2474147621933256,NO WARNING
+Rangpur,Unhealthy,Moderate,Unhealthy,0.8091240900588269,WARNING
+Rangpur,Moderate,Unhealthy,Moderate,0.44648802221689227,WARNING
+Rangpur,Unhealthy,Unhealthy,Unhealthy,0.6038408807728803,WARNING
+Rangpur,Unhealthy,Moderate,Unhealthy,0.7815318725404445,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.4492461372259975,WARNING
+Rangpur,Moderate,Unhealthy,Moderate,0.3237721984130609,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.3536523437626379,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.23203529540854329,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.19106026129948242,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.1144581709907044,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.07347895694430048,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.06527784548729022,NO WARNING
+Savar,Moderate,Good,Moderate,0.06649399517377105,NO WARNING
+Savar,Good,Good,Good,0.027114532524695194,NO WARNING
+Savar,Good,Good,Good,0.032841342995791216,NO WARNING
+Savar,Good,Good,Good,0.02390600595180814,NO WARNING
+Savar,Good,Good,Good,0.020336116305993357,NO WARNING
+Savar,Good,Good,Moderate,0.022927084531509122,NO WARNING
+Savar,Good,Moderate,Moderate,0.023170220460423153,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.062054716741898976,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.08237392799011341,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.07905267383583092,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.07731647150057228,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.08697280017640219,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.06833901948184058,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.1355744974583326,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.19503090433490294,NO WARNING
+Savar,Moderate,Moderate,Moderate,0.16961445404155193,NO WARNING
+Savar,Moderate,Good,Moderate,0.15293476829483954,NO WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.981547772153398,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9903850841964094,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.989450723350876,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.976032925915814,WARNING
+Savar,Very Unhealthy,Unhealthy,Very Unhealthy,0.9599306481649768,WARNING
+Savar,Unhealthy,Unhealthy,Very Unhealthy,0.7865396109408385,WARNING
+Savar,Unhealthy,Unhealthy,Unhealthy,0.7386141941631412,WARNING
+Savar,Unhealthy,Unhealthy,Very Unhealthy,0.8096868435285709,WARNING
+Savar,Unhealthy,Unhealthy,Very Unhealthy,0.8065057597974477,WARNING
+Savar,Unhealthy,Very Unhealthy,Unhealthy,0.7084851611322212,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9803479925749324,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.978374579249391,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9747906134490278,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9819629969952387,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9828913910056643,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9821074849794581,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9865437029459152,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9810205398353713,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.968841606164227,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9693047779861024,WARNING
+Savar,Very Unhealthy,Unhealthy,Very Unhealthy,0.9556461333075978,WARNING
+Savar,Unhealthy,Very Unhealthy,Very Unhealthy,0.7726024772319123,WARNING
+Savar,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9507491707063869,WARNING
+Khulna,Moderate,Good,Moderate,0.18387379315678304,NO WARNING
+Khulna,Good,Moderate,Moderate,0.08192753816931607,NO WARNING
+Khulna,Moderate,Good,Moderate,0.13907862943653435,NO WARNING
+Khulna,Good,Moderate,Good,0.06846477180463914,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.2808795988176603,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.14644976239369356,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.13230120145673369,NO WARNING
+Khulna,Moderate,Unhealthy,Moderate,0.3391523293942221,NO WARNING
+Khulna,Unhealthy,Very Unhealthy,Very Unhealthy,0.9394532524880592,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9958869281361891,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9949318779192388,WARNING
+Khulna,Very Unhealthy,Unhealthy,Very Unhealthy,0.9858383117800033,WARNING
+Khulna,Unhealthy,Moderate,Unhealthy,0.8818399820360201,WARNING
+Khulna,Moderate,Moderate,Moderate,0.26983336343066217,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.20791303351150645,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.2729068787185164,NO WARNING
+Khulna,Moderate,Moderate,Moderate,0.4439347372284851,WARNING
+Khulna,Moderate,Moderate,Moderate,0.22861292163041963,NO WARNING
+Khulna,Moderate,Unhealthy,Moderate,0.17743711313304006,NO WARNING
+Khulna,Unhealthy,Very Unhealthy,Very Unhealthy,0.9586999304620403,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9959544726046157,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.997179153814991,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9977989313578889,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.997705616227485,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998604174852033,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9984272640975865,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9977782203453991,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983773665685907,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986961342467686,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9984521277509171,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998686433590285,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9988590424165951,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987723116614282,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9991740695699345,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9994172986469865,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992451287153384,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989099489684558,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989208095871482,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9991196716062934,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9990349624180564,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9991603693122321,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985721312644076,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9979535917971147,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989024548543324,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998875524999402,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987997234277505,WARNING
+Mymensingh,Unhealthy,Unhealthy,Moderate,0.4582145449715356,WARNING
+Narsingdi,Unhealthy,Moderate,Moderate,0.559899856813741,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.27799330088864777,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.6370408321855391,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.23700464768884588,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.13170427750810246,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.7274528310096902,WARNING
+Narsingdi,Moderate,Unhealthy,Moderate,0.3558092743526148,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.16883722931990686,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.7369109642178736,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.620792337830968,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.16823229072450238,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.7628419929159094,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.5906323638490314,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.104651629428014,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.7106607703665437,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.6532994245017543,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.17719263855501888,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.7473210588877645,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.7422291766642598,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.20372133860254998,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.6756683473589105,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.631284116921077,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.12430763420716973,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.73191478224318,WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.7729448878629905,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.08662452965441224,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.7218519049550974,WARNING
+Narsingdi,Unhealthy,Moderate,Unhealthy,0.6825217967416136,WARNING
+Rangpur,Moderate,Moderate,Moderate,0.09705078284427,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.6099583271161189,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.35306205344879815,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.06976677405967592,NO WARNING
+Mymensingh,Unhealthy,Moderate,Unhealthy,0.7117819162242836,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.22246075490570374,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.08601389911325229,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.409238897841813,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.20048348854722725,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.05116057362896763,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.4310569349808917,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.19747702557033026,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.06000101792157899,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.2399453194142342,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.3585682912039852,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.08361610014947563,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.25579825991065314,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.19663805030603065,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.15245392788849843,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.24774158633055662,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.15619891386478807,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.16976477155845987,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.33520427208429904,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.15036415511198092,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.4611751235637021,WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.5147767913290755,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.13011974194597625,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.45227921198053006,WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.3582820254800523,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.1904008744494445,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.3088555617434463,NO WARNING
+Mymensingh,Moderate,Unhealthy,Moderate,0.44820318847050566,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.25298578742416444,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.27454644017054813,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Unhealthy,0.632140523359413,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.18210839011318933,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.1812489258853302,NO WARNING
+Mymensingh,Unhealthy,Unhealthy,Moderate,0.5720494958489455,WARNING
+Narsingdi,Moderate,Unhealthy,Moderate,0.3704271627040965,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.18333754398563912,NO WARNING
+Mymensingh,Unhealthy,Moderate,Unhealthy,0.6009628380473325,WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.07537664805002481,NO WARNING
+Mymensingh,Moderate,Good,Moderate,0.055004258824126635,NO WARNING
+Mymensingh,Good,Good,Moderate,0.029697366478480935,NO WARNING
+Mymensingh,Good,Moderate,Moderate,0.030082779191601426,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.06421200757041624,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.07148960529546652,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.06865534329952679,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.07115761518620768,NO WARNING
+Mymensingh,Moderate,Good,Moderate,0.05194769001595853,NO WARNING
+Mymensingh,Good,Good,Moderate,0.021353046405798107,NO WARNING
+Mymensingh,Good,Good,Moderate,0.0228230186954801,NO WARNING
+Mymensingh,Good,Good,Moderate,0.02507875947525268,NO WARNING
+Mymensingh,Good,Good,Moderate,0.028860359540198603,NO WARNING
+Mymensingh,Good,Good,Moderate,0.028447631574795983,NO WARNING
+Mymensingh,Good,Moderate,Moderate,0.024940687723556017,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.06085583838157929,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.06489417854839336,NO WARNING
+Mymensingh,Moderate,Good,Moderate,0.0796239236251028,NO WARNING
+Mymensingh,Good,Good,Moderate,0.03353650568216841,NO WARNING
+Mymensingh,Good,Good,Moderate,0.0470379534850032,NO WARNING
+Mymensingh,Good,Moderate,Moderate,0.04177631202513936,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.07315485141456354,NO WARNING
+Mymensingh,Moderate,Good,Moderate,0.06830899264826398,NO WARNING
+BARC,Moderate,Moderate,Unhealthy,0.6663563440304792,WARNING
+Cumilla,Unhealthy,Unhealthy,Very Unhealthy,0.8238048870650663,WARNING
+Sylhet,Moderate,Moderate,Moderate,0.13865460985465328,NO WARNING
+BARC,Moderate,Moderate,Moderate,0.48604864816906035,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.7913381326065778,WARNING
+Sylhet,Moderate,Moderate,Moderate,0.12948442819128686,NO WARNING
+BARC,Moderate,Unhealthy,Moderate,0.3377781053730594,NO WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.6040446891058305,WARNING
+Sylhet,Moderate,Good,Moderate,0.08470760353960154,NO WARNING
+BARC,Unhealthy,Very Unhealthy,Unhealthy,0.7259339167635944,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.6536343955299049,WARNING
+Sylhet,Good,Good,Good,0.035933169137071425,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9838727380371793,WARNING
+Cumilla,Unhealthy,Moderate,Unhealthy,0.5729271078622328,WARNING
+Sylhet,Good,Good,Good,0.035046823392363244,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9925649983672495,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.16794420235757337,NO WARNING
+Sylhet,Good,Good,Good,0.03534307144649361,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9830869361417947,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.1505324503106193,NO WARNING
+Sylhet,Good,Good,Good,0.034316646232232184,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9855918257960846,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.09791766718412984,NO WARNING
+Sylhet,Good,Good,Good,0.034366235695713086,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9899514240425087,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.10224263053057872,NO WARNING
+Sylhet,Good,Moderate,Good,0.03358765042448618,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9898536153862153,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.07152900446352291,NO WARNING
+Sylhet,Moderate,Good,Moderate,0.0626466639240598,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9946705256789063,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.050036876292807536,NO WARNING
+Sylhet,Good,Good,Good,0.032338724389656445,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9933675734995296,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.05073311140342545,NO WARNING
+Sylhet,Good,Moderate,Good,0.03423145418821945,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9941743932726548,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.05795893866433889,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.06388067427816475,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9978989255451411,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.052337129987003655,NO WARNING
+Sylhet,Moderate,Good,Moderate,0.08314733339407909,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.995518683036599,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.06268167129694924,NO WARNING
+Sylhet,Good,Moderate,Good,0.0438478845851659,NO WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9963676116909453,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.06423149160034708,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.07590289945082994,NO WARNING
+BARC,Very Unhealthy,Unhealthy,Very Unhealthy,0.9767037070664164,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.07979923274391185,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.07383391477265003,NO WARNING
+BARC,Unhealthy,Very Unhealthy,Unhealthy,0.8844287955103958,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.12274836064563104,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.0829205950971309,NO WARNING
+BARC,Very Unhealthy,Unhealthy,Very Unhealthy,0.9767154607862016,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.16624150733488569,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.09341857926638107,NO WARNING
+BARC,Unhealthy,Unhealthy,Very Unhealthy,0.9064110000805358,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.1835768857712214,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.0997238765172305,NO WARNING
+BARC,Unhealthy,Very Unhealthy,Very Unhealthy,0.891350424565119,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.336576384610748,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.10592508707174704,NO WARNING
+BARC,Very Unhealthy,Unhealthy,Very Unhealthy,0.9631153722454958,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.299646072725388,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.14837226200361792,NO WARNING
+BARC,Unhealthy,Very Unhealthy,Very Unhealthy,0.9089440721544639,WARNING
+Cumilla,Moderate,Moderate,Moderate,0.184653739814867,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.12380924163060969,NO WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9788393739730735,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9893866879414107,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9912366639839336,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9887953185702203,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9898025474632175,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.985069460660276,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9899451947737442,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9911581478673096,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9748393478478804,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9917111995035118,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9812550120965496,WARNING
+Darussalam,Very Unhealthy,Unhealthy,Very Unhealthy,0.9850655213263895,WARNING
+Darussalam,Unhealthy,Very Unhealthy,Unhealthy,0.7575163754281058,WARNING
+Darussalam,Very Unhealthy,Unhealthy,Very Unhealthy,0.9656488268788106,WARNING
+Darussalam,Unhealthy,Very Unhealthy,Unhealthy,0.5859761142811339,WARNING
+Darussalam,Very Unhealthy,Unhealthy,Very Unhealthy,0.9560074142948076,WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.7422313534766646,WARNING
+Darussalam,Unhealthy,Moderate,Moderate,0.4674973340178756,WARNING
+Darussalam,Moderate,Unhealthy,Moderate,0.21730441495040906,NO WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.5613371496186291,WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.5832107950424266,WARNING
+Darussalam,Unhealthy,Unhealthy,Moderate,0.6222406682500727,WARNING
+Darussalam,Unhealthy,Unhealthy,Moderate,0.5405061023875344,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9741126246912026,WARNING
+Khulna,Very Unhealthy,Unhealthy,Very Unhealthy,0.9922937089710095,WARNING
+Khulna,Unhealthy,Unhealthy,Very Unhealthy,0.9219897966724341,WARNING
+Khulna,Unhealthy,Unhealthy,Unhealthy,0.8231967030902789,WARNING
+Khulna,Unhealthy,Very Unhealthy,Unhealthy,0.9119862972058415,WARNING
+Khulna,Very Unhealthy,Unhealthy,Very Unhealthy,0.9783172061110503,WARNING
+Khulna,Unhealthy,Unhealthy,Unhealthy,0.8761546768835682,WARNING
+Khulna,Unhealthy,Very Unhealthy,Very Unhealthy,0.9470700677260819,WARNING
+Khulna,Very Unhealthy,Unhealthy,Very Unhealthy,0.9964622904924721,WARNING
+Khulna,Unhealthy,Very Unhealthy,Very Unhealthy,0.9455022415102636,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9867269966984531,WARNING
+Khulna,Very Unhealthy,Unhealthy,Very Unhealthy,0.9948781886055881,WARNING
+Khulna,Unhealthy,Very Unhealthy,Unhealthy,0.9007516572396588,WARNING
+Khulna,Very Unhealthy,Unhealthy,Very Unhealthy,0.9912178851281509,WARNING
+Khulna,Unhealthy,Moderate,Unhealthy,0.900415718418089,WARNING
+Khulna,Moderate,Unhealthy,Unhealthy,0.655341266581827,WARNING
+Khulna,Unhealthy,Very Unhealthy,Unhealthy,0.8443335064685968,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9913975277584045,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9940611062586815,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982570098818757,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9978363061260076,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9969555604482326,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9972637819523877,WARNING
+Mymensingh,Good,Moderate,Moderate,0.048874600551177594,NO WARNING
+Mymensingh,Moderate,Good,Moderate,0.05967675170861016,NO WARNING
+Mymensingh,Good,Good,Moderate,0.035556055871366975,NO WARNING
+Mymensingh,Good,Good,Moderate,0.03652540572810768,NO WARNING
+Mymensingh,Good,Good,Moderate,0.03740177465253708,NO WARNING
+Mymensingh,Good,Good,Moderate,0.03410424152258588,NO WARNING
+Mymensingh,Good,Moderate,Moderate,0.03936145175441929,NO WARNING
+Mymensingh,Moderate,Good,Moderate,0.05275009593187131,NO WARNING
+Mymensingh,Good,Good,Moderate,0.02867902577557068,NO WARNING
+Mymensingh,Good,Moderate,Moderate,0.026605565006674645,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.06384940521827681,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.13176068562782028,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.11797429993759817,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.12216563246535084,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.1937364040066388,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.10554071401085666,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.07046270827748768,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.10764429667593563,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.09776816105812916,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.14084082093934655,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.1993705702874931,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.15990359583151992,NO WARNING
+Mymensingh,Moderate,Moderate,Moderate,0.099701058146122,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.10665525147565502,NO WARNING
+Sylhet,Moderate,Good,Moderate,0.08439255718560616,NO WARNING
+Sylhet,Good,Good,Good,0.04122118772448296,NO WARNING
+Sylhet,Good,Good,Good,0.03822739577638639,NO WARNING
+Sylhet,Good,Good,Good,0.034519142501413566,NO WARNING
+Sylhet,Good,Good,Good,0.03705648143913314,NO WARNING
+Sylhet,Good,Good,Good,0.03650132131571197,NO WARNING
+Sylhet,Good,Good,Good,0.03711396680439964,NO WARNING
+Sylhet,Good,Good,Good,0.03476554019436144,NO WARNING
+Sylhet,Good,Good,Good,0.03505764979964748,NO WARNING
+Sylhet,Good,Good,Good,0.03504164360759843,NO WARNING
+Sylhet,Good,Good,Good,0.035051672678761234,NO WARNING
+Sylhet,Good,Good,Good,0.03524484198514375,NO WARNING
+Sylhet,Good,Good,Good,0.03363788041219444,NO WARNING
+Sylhet,Good,Good,Good,0.038933222754268484,NO WARNING
+Sylhet,Good,Good,Good,0.0368102358631576,NO WARNING
+Sylhet,Good,Good,Good,0.04509099908312084,NO WARNING
+Sylhet,Good,Good,Good,0.05323395465960008,NO WARNING
+Sylhet,Good,Good,Good,0.05878934630340589,NO WARNING
+Sylhet,Good,Good,Good,0.05511074005928455,NO WARNING
+Sylhet,Good,Moderate,Good,0.058288556238487596,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.09623459783766022,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.10648237709269678,NO WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9908296845064485,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9956053165585269,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9952524128944055,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9956862939061247,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9957343476145047,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.996364480401785,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9962341796051861,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9973143096518137,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9980946172358082,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9977013052496817,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9945053434227153,WARNING
+Khulna,Very Unhealthy,Unhealthy,Very Unhealthy,0.9960381131166398,WARNING
+Khulna,Unhealthy,Unhealthy,Unhealthy,0.8844505804327094,WARNING
+Khulna,Unhealthy,Unhealthy,Unhealthy,0.8542135507016884,WARNING
+Khulna,Unhealthy,Moderate,Unhealthy,0.9103304166297457,WARNING
+Khulna,Moderate,Unhealthy,Moderate,0.31892824952141546,NO WARNING
+Khulna,Unhealthy,Moderate,Unhealthy,0.8371051853126558,WARNING
+Khulna,Moderate,Moderate,Unhealthy,0.6894839531580945,WARNING
+Khulna,Moderate,Very Unhealthy,Moderate,0.32102980400826486,NO WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9894674260568994,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9979723328096628,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9978971050973486,WARNING
+Khulna,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9976320184072671,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9889389433243565,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9948622293623381,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9958935031119147,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9959506736529602,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9949732812315052,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.995131755345731,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9954677282752492,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9969553139620673,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9963413527411398,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9963967382237804,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9953170517126241,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9977969955786441,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9977007377010504,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985357030172558,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.996848775475137,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9948488375941191,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9966694620108114,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983301860210818,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9972987212154176,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9988471187480825,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9984365270338703,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986490802376511,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9962793876921571,WARNING
+Sylhet,Moderate,Very Unhealthy,Moderate,0.1015667150275424,NO WARNING
+Sylhet,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9568470191931353,WARNING
+Sylhet,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9691027365422754,WARNING
+Sylhet,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9676254033054232,WARNING
+Sylhet,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9686515530839594,WARNING
+Sylhet,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9695330096536035,WARNING
+Sylhet,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9291782384306921,WARNING
+Sylhet,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9362364591328495,WARNING
+Sylhet,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9417047646615908,WARNING
+Sylhet,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9457392680873968,WARNING
+Sylhet,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9445537008985416,WARNING
+Sylhet,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9437657359045846,WARNING
+Sylhet,Very Unhealthy,Moderate,Very Unhealthy,0.9436904522602216,WARNING
+Sylhet,Moderate,Moderate,Moderate,0.05686450682138712,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.05566324102606618,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.058240262917080385,NO WARNING
+Sylhet,Moderate,Good,Moderate,0.07661491425459904,NO WARNING
+Sylhet,Good,Moderate,Good,0.04564860105234789,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.10207619084242081,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.10960140281061584,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.15362922837843027,NO WARNING
+Sylhet,Moderate,Moderate,Moderate,0.3998660820743713,NO WARNING
+Sylhet,Moderate,Unhealthy,Moderate,0.3453309278519854,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.10011493712942252,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.09814823950209911,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.09205456515792651,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.08488139011273055,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.09511230594674902,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.09474538149495902,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.10016712148018166,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.13436168390624922,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.07598029605251355,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.08133428229916881,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.08839811452464644,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.09401299662423554,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.10837966037048899,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.08862199884019964,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.09725486338549424,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.09002398275900156,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.10251737235945123,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.12876753900057133,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.10450410979296774,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.13980556162650368,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.1264729017925854,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.14399266830630048,NO WARNING
+Rangpur,Moderate,Moderate,Moderate,0.14666398426017613,NO WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9950309779445746,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9974671381629399,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9913478957681311,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9921733981195053,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9929210969642125,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9896088126703813,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9932371647437547,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.992429268887583,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9920739063438847,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9916878913836699,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9955536909715701,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9925637574333535,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.987836972043813,WARNING
+Rajshahi,Very Unhealthy,Unhealthy,Unhealthy,0.983452321965852,WARNING
+Rajshahi,Unhealthy,Very Unhealthy,Unhealthy,0.9307009670274593,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9860499448640797,WARNING
+Rajshahi,Very Unhealthy,Unhealthy,Very Unhealthy,0.9881868280233619,WARNING
+Rajshahi,Unhealthy,Very Unhealthy,Unhealthy,0.9328292053033174,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9928741114901395,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9953375141620987,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9959181653192283,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9976312503057839,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9974226813175181,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9929656754174458,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9940432605874822,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9908776741944234,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9831059043949927,WARNING
+Cumilla,Very Unhealthy,Unhealthy,Very Unhealthy,0.9750714214873695,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.7749653139930461,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.798439347670431,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.7687432828881449,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.830452115568939,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.801411292828694,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.6438137935277606,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.5895958481860879,WARNING
+Cumilla,Unhealthy,Unhealthy,Unhealthy,0.584628542871079,WARNING
+Cumilla,Unhealthy,Very Unhealthy,Unhealthy,0.7725118143108982,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9885593542238157,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9901987508302375,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9925253227732879,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9934654649967307,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9910328366115873,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9960444518401534,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9980575578218501,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985233719310974,WARNING
+Cumilla,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982781274055866,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9902570903948033,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9914496685121413,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9918933529974019,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9903959767337577,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9854229995657552,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9912750987640754,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9929832549133675,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9931413831974628,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9937622177130858,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9975302475240125,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9968706255553261,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9969147980580443,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998353504891782,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9984434254218987,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9980716145140088,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983139711707284,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985279516322908,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9984059536229279,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9990124388679487,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9990548108811126,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989354563498709,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9957848116469677,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9963961921872347,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.13042392719975268,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.07871142335724668,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.10637070623833218,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.08097064429469839,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.06602756288165795,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.07112752451012541,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.05202874477425609,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.050072475205907345,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.051012841901749845,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.05561389307522459,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.06844324243402251,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.061482851400079516,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.057432850496873376,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.05366585020757172,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.06895838957857045,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.07925606118454287,NO WARNING
+Narsingdi,Moderate,Unhealthy,Moderate,0.20652107698439282,NO WARNING
+Narsingdi,Unhealthy,Moderate,Moderate,0.4619319384625637,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.165722944447316,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.21542242218127836,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.19599253238785705,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.1387920724793612,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.12059939275693606,NO WARNING
+Gazipur,Moderate,Moderate,Moderate,0.07543130902547655,NO WARNING
+Gazipur,Moderate,Unhealthy,Moderate,0.08614263619596614,NO WARNING
+Gazipur,Unhealthy,Unhealthy,Very Unhealthy,0.7519983767749248,WARNING
+Gazipur,Unhealthy,Very Unhealthy,Unhealthy,0.6713079844615693,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9948492515406495,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9903137869354217,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9900296087332907,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9921958275408491,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9898530538016099,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9940983199174424,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9912457818758066,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9922169241346188,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9905445751940027,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9937669490618077,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9908781235281378,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9902590794405212,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9894627225047747,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9893968375092349,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9892554234816464,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9897532542689804,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9891996507309008,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9908517558835989,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9908802552639997,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9853267301290443,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9856439750150503,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9791498613617046,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9934414776154108,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9906006373471572,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9932467741115331,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9909141390844446,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9918004769563205,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9920055293183233,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9978306899798602,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9981413303281274,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985504504457556,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986758813814783,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985412354285934,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9978448738321195,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9974308850197317,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9972990911149228,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982413840981342,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9981235848301915,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9946345286578845,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9942843105050193,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9917063955708594,WARNING
+CDA,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9947161784528306,WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.06126919125602237,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.05983490687269885,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.07393588928767371,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.0695785344662464,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.06401073646056699,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.05052575361049897,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.049756905706480975,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.06346354751976271,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.07487216383469064,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.060981140485160706,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.07497792885260508,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.1514904950735821,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.0805661139033125,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.14370243230614277,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.15479753481121805,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.1378002644343599,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.25918934654207115,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.2821957506810269,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.19525362438899127,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.3502339933908583,NO WARNING
+Narsingdi,Moderate,Moderate,Moderate,0.39168675914792994,NO WARNING
+Narsingdi,Moderate,Unhealthy,Moderate,0.22456596973674453,NO WARNING
+Narsingdi,Unhealthy,Unhealthy,Unhealthy,0.7172633394622889,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9971587457422711,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987724647878549,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986419149741406,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987303182295105,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987724452159781,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987804004207739,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9988551763794639,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989827543736843,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9990434963181726,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.999030747180795,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989776019111,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986739109613388,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982941262523818,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9978512508341149,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9975445512945863,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982291960373183,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9979981705538389,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998258169515959,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986323046596596,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9990455644657519,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9991031246776831,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9988897800098194,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987817011144812,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9936883203960086,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9972346492770061,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985125795874126,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998675601757379,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9978055563524956,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987664634012798,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998757367501486,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989237006503827,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989311976045433,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989585905215349,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987764565082659,WARNING
+Gazipur,Very Unhealthy,Unhealthy,Very Unhealthy,0.9982491050458902,WARNING
+Gazipur,Unhealthy,Unhealthy,Very Unhealthy,0.9610039419471217,WARNING
+Gazipur,Unhealthy,Unhealthy,Very Unhealthy,0.9639307128279928,WARNING
+Gazipur,Unhealthy,Unhealthy,Very Unhealthy,0.9632526028765609,WARNING
+Gazipur,Unhealthy,Unhealthy,Very Unhealthy,0.9647897067903722,WARNING
+Gazipur,Unhealthy,Very Unhealthy,Very Unhealthy,0.9646589318839874,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9950620305957697,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.996232588608243,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982926870200484,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998832410690271,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987371371857207,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998653381788031,WARNING
+TV Station,Unhealthy,Moderate,Unhealthy,0.5640932426123908,WARNING
+TV Station,Moderate,Moderate,Moderate,0.12683896297924527,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.07403699225603055,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.06271383932099005,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.0410221586480973,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.0463895750544173,NO WARNING
+TV Station,Moderate,Good,Moderate,0.044651051578881176,NO WARNING
+TV Station,Good,Good,Moderate,0.0225810535830371,NO WARNING
+TV Station,Good,Moderate,Good,0.025964657092349165,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.057160476643251246,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.05943177278365283,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.05406707278437671,NO WARNING
+TV Station,Moderate,Good,Moderate,0.08468138038664537,NO WARNING
+TV Station,Good,Moderate,Good,0.019173034937728796,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.05473879792479051,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.0833507994861879,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.17490983726465825,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.06470442845212379,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.32759122678137026,NO WARNING
+TV Station,Moderate,Unhealthy,Moderate,0.1664362485028332,NO WARNING
+TV Station,Unhealthy,Unhealthy,Unhealthy,0.5537760334477062,WARNING
+TV Station,Unhealthy,Unhealthy,Unhealthy,0.8133254408726264,WARNING
+TV Station,Unhealthy,Unhealthy,Unhealthy,0.8035816815472884,WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.7359708291875409,WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.6958752462644057,WARNING
+Darussalam,Unhealthy,Very Unhealthy,Unhealthy,0.7089501893168664,WARNING
+Darussalam,Very Unhealthy,Unhealthy,Very Unhealthy,0.9846531337796092,WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.60410912411291,WARNING
+Darussalam,Unhealthy,Very Unhealthy,Unhealthy,0.7219029403351378,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9946200956675458,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9953855788927263,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9956791740388334,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.993683200907886,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9941418087570216,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9925746376134996,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9953839527369415,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9940350254038385,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9955460132952901,WARNING
+Darussalam,Very Unhealthy,Unhealthy,Very Unhealthy,0.9938787555145802,WARNING
+Darussalam,Unhealthy,Unhealthy,Moderate,0.39303852311302956,NO WARNING
+Darussalam,Unhealthy,Unhealthy,Moderate,0.479871495262934,WARNING
+Darussalam,Unhealthy,Very Unhealthy,Very Unhealthy,0.8555408404252793,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.977789845512836,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9725212340319799,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9846925325817576,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.992160861816222,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9959673224130777,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983335006089274,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983270512873834,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9984609662495725,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9971423433664196,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986833045560971,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987531246868743,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985847533333276,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986431774595165,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9990023711673662,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9975526584672358,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989650470285699,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998885813757086,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983882263955357,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9979001436615407,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985988473643388,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987879574068669,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986761664089407,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998855748870576,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987992117190573,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985551317039422,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986702024856329,WARNING
+BARC,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9983221235338466,WARNING
+TV Station,Unhealthy,Unhealthy,Unhealthy,0.6451856997299961,WARNING
+TV Station,Unhealthy,Moderate,Moderate,0.421375947127172,WARNING
+TV Station,Moderate,Moderate,Moderate,0.11279270476677675,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.1359219692345979,NO WARNING
+TV Station,Moderate,Good,Moderate,0.11639200260411389,NO WARNING
+TV Station,Good,Good,Good,0.052376476161141536,NO WARNING
+TV Station,Good,Moderate,Good,0.04216128115240074,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.06707616215332926,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.06066578015211627,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.09583145685445155,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.0998641302003815,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.15702462282531596,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.20691053433235504,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.0997889720956293,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.1708296912513182,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.27060423529499833,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.29634438358819726,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.3302947887695745,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.3057853083940347,NO WARNING
+TV Station,Moderate,Unhealthy,Moderate,0.32393257269802844,NO WARNING
+TV Station,Unhealthy,Unhealthy,Unhealthy,0.5494130987048212,WARNING
+TV Station,Unhealthy,Unhealthy,Unhealthy,0.8342029948549698,WARNING
+TV Station,Unhealthy,Unhealthy,Unhealthy,0.801261649923833,WARNING
+TV Station,Unhealthy,Moderate,Unhealthy,0.570757149916387,WARNING
+TV Station,Moderate,Moderate,Moderate,0.1711001423709842,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.1048642589786935,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.07662984308726484,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.08086329859901392,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.043815623812203074,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.05329965967180831,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.13300287182115103,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.1806246702269446,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.3483834891311472,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.09367609762885512,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.04901118537362862,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.2255370979918276,NO WARNING
+TV Station,Moderate,Moderate,Moderate,0.13409849843642274,NO WARNING
+TV Station,Moderate,Unhealthy,Moderate,0.08964977118701882,NO WARNING
+TV Station,Unhealthy,Unhealthy,Moderate,0.4937392299020844,WARNING
+TV Station,Unhealthy,Unhealthy,Unhealthy,0.680111766124077,WARNING
+TV Station,Unhealthy,Unhealthy,Unhealthy,0.8090702805162484,WARNING
+TV Station,Unhealthy,Moderate,Unhealthy,0.8194983535256697,WARNING
+TV Station,Moderate,Unhealthy,Moderate,0.27920407688282634,NO WARNING
+TV Station,Unhealthy,Unhealthy,Unhealthy,0.7684763013187541,WARNING
+TV Station,Unhealthy,Unhealthy,Unhealthy,0.5394309570160807,WARNING
+TV Station,Unhealthy,Unhealthy,Moderate,0.4932571244573899,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9416971739279073,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9639991217800395,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9921776285013763,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9929181263035007,WARNING
+Darussalam,Very Unhealthy,Unhealthy,Very Unhealthy,0.9576754966851859,WARNING
+Darussalam,Unhealthy,Very Unhealthy,Unhealthy,0.7160998631471013,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9906456340919751,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9934461323468982,WARNING
+Darussalam,Very Unhealthy,Unhealthy,Very Unhealthy,0.9798866655514056,WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.7511409216356106,WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.8308995793052073,WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.8270551308996608,WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.6784876882781395,WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.7157684998354092,WARNING
+Darussalam,Unhealthy,Very Unhealthy,Unhealthy,0.7987463619384598,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Unhealthy,0.9633288624313511,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9708391499995911,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9776000413743151,WARNING
+Darussalam,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9916514226147931,WARNING
+Darussalam,Very Unhealthy,Unhealthy,Very Unhealthy,0.9669542834694316,WARNING
+Darussalam,Unhealthy,Unhealthy,Unhealthy,0.7287840721114259,WARNING
+Darussalam,Unhealthy,Unhealthy,Moderate,0.5317349485918925,WARNING
+Darussalam,Unhealthy,Moderate,Moderate,0.3769657063083245,NO WARNING
+BARC,Moderate,Moderate,Moderate,0.5767153473594446,WARNING
+BARC,Moderate,Unhealthy,Moderate,0.5068706058050023,WARNING
+BARC,Unhealthy,Moderate,Moderate,0.4577322314004366,WARNING
+BARC,Moderate,Unhealthy,Unhealthy,0.5654267565004506,WARNING
+BARC,Unhealthy,Moderate,Unhealthy,0.716742275838375,WARNING
+BARC,Moderate,Unhealthy,Moderate,0.4001614320805593,NO WARNING
+BARC,Unhealthy,Very Unhealthy,Moderate,0.5665751956704681,WARNING
+BARC,Very Unhealthy,Unhealthy,Very Unhealthy,0.9790441699777017,WARNING
+BARC,Unhealthy,Unhealthy,Very Unhealthy,0.8351339200979457,WARNING
+BARC,Unhealthy,Very Unhealthy,Unhealthy,0.7436255881933318,WARNING
+BARC,Very Unhealthy,Unhealthy,Very Unhealthy,0.9673453901978708,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.7327325451080636,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.7538670864537722,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.8428018189257543,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.6699222126753897,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.7278836307230427,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.8758547902756606,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.8366680516078411,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.7012078989564716,WARNING
+BARC,Unhealthy,Moderate,Unhealthy,0.6808962360405428,WARNING
+BARC,Moderate,Moderate,Unhealthy,0.5600654476178489,WARNING
+BARC,Moderate,Unhealthy,Unhealthy,0.586517821960934,WARNING
+BARC,Unhealthy,Unhealthy,Unhealthy,0.6514922978494183,WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.13536805583314657,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.06450506948149469,NO WARNING
+Rajshahi,Moderate,Good,Moderate,0.06993280088491385,NO WARNING
+Rajshahi,Good,Good,Good,0.026747748009178784,NO WARNING
+Rajshahi,Good,Good,Good,0.024295879720126246,NO WARNING
+Rajshahi,Good,Good,Good,0.021523967976627395,NO WARNING
+Rajshahi,Good,Good,Good,0.026698375132455973,NO WARNING
+Rajshahi,Good,Good,Good,0.03141642217614276,NO WARNING
+Rajshahi,Good,Moderate,Moderate,0.031213208704664742,NO WARNING
+Rajshahi,Moderate,Moderate,Moderate,0.09348419274391609,NO WARNING
+Rajshahi,Moderate,Unhealthy,Moderate,0.15175807476028325,NO WARNING
+Rajshahi,Unhealthy,Unhealthy,Unhealthy,0.7085870790610956,WARNING
+Rajshahi,Unhealthy,Unhealthy,Unhealthy,0.8011792785495698,WARNING
+Rajshahi,Unhealthy,Very Unhealthy,Unhealthy,0.8748829286245257,WARNING
+Rajshahi,Very Unhealthy,Unhealthy,Very Unhealthy,0.9768836411026958,WARNING
+Rajshahi,Unhealthy,Very Unhealthy,Unhealthy,0.8749271373731202,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9780901793909254,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9810650351532504,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9872891974394262,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.990193899329376,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9928662509423958,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.993045035033652,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9920493449435871,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9981116145240925,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9991844398089597,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992225890325405,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992543765652072,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992310646522943,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992591046405371,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992845136070441,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993474977229632,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993114687197145,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993008144342561,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9991636750765566,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993087486339775,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992099726668293,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992039884836839,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992521293678982,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992475271772783,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992297313478615,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993257686762556,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9995162279423829,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9995402026264242,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9995493735847292,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.999477756561397,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9994529095456861,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9769994264593733,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9894300607304032,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9874997729124644,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9867826451990654,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Unhealthy,0.981103132299902,WARNING
+Rajshahi,Very Unhealthy,Unhealthy,Unhealthy,0.9566760400395491,WARNING
+Rajshahi,Unhealthy,Unhealthy,Unhealthy,0.8485348497070891,WARNING
+Rajshahi,Unhealthy,Unhealthy,Unhealthy,0.8149963365612285,WARNING
+Rajshahi,Unhealthy,Unhealthy,Unhealthy,0.8610512271270161,WARNING
+Rajshahi,Unhealthy,Unhealthy,Unhealthy,0.7550975625209072,WARNING
+Rajshahi,Unhealthy,Unhealthy,Unhealthy,0.6309617529553186,WARNING
+Rajshahi,Unhealthy,Unhealthy,Unhealthy,0.8098192557758712,WARNING
+Rajshahi,Unhealthy,Unhealthy,Unhealthy,0.8681837231958165,WARNING
+Rajshahi,Unhealthy,Very Unhealthy,Unhealthy,0.9044548878217347,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9775649399144783,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9872198755536813,WARNING
+Rajshahi,Very Unhealthy,Unhealthy,Very Unhealthy,0.9818495412011781,WARNING
+Rajshahi,Unhealthy,Unhealthy,Unhealthy,0.9323068658484264,WARNING
+Rajshahi,Unhealthy,Very Unhealthy,Unhealthy,0.9336002094787423,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9910681166362724,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9938590365247139,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9933506458942856,WARNING
+Rajshahi,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9938170940682454,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9980578646444013,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9991987464013311,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992599725754326,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9994279581845158,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9994446340269558,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993719798041136,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993013550839062,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.999287730128882,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993811809135291,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993067359294029,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993181898866833,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993761324734873,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9994144500725964,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993858676257932,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993738512898876,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993762631114274,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993937907163453,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9994765778990558,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9994304076612086,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9994306937040629,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9993687999246932,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992882753236434,WARNING
+Barishal,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9992550949708455,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9964160498772613,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9982924261444175,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9984029006606995,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9985976273613847,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.998626502977227,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9986663911137321,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9987034886478056,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9988283928719277,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9988666129216309,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989123046678464,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989157086953692,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989250810574574,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989225862501488,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9990191571148653,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9990296670422819,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9988317713032242,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9990804127521956,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9990607505563551,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989625522764257,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989725728434905,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9989568463925173,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9988514845737894,WARNING
+Gazipur,Very Unhealthy,Very Unhealthy,Very Unhealthy,0.9988106026340487,WARNING
