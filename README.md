@@ -1,0 +1,7 @@
+# AirSense website
+1. Extract this ZIP. Open export_model.ipynb in Google Colab. Run the training notebook with your CAMS_BD.csv in Google Drive (the original path is retained). The final added cell downloads air_quality_outputs.zip with the exact warning threshold. If you already have the exported model files, you can use those instead (rounded threshold fallback).
+2. Extract the model ZIP into the air_quality_outputs folder next to app.py. Ensure the .cbm and .pkl files are directly inside that folder, not a nested folder. Only load trusted model files.
+3. Open a terminal in the website folder. Run `python -m pip install -r requirements.txt`, then `python app.py`.
+4. Open http://127.0.0.1:5000 in your browser. The notebook analytics are available without model files; real prediction requires the exports.
+
+The HTML/CSS interface uses Flask to run actual CatBoost inference. Manual input includes all 15 measurements; missing flags are zero because all are required, IsWeekend is calculated rather than imputed, numeric columns follow the exported order and scaler, and numeric model labels are decoded. These are deliberate corrections to the notebook manual-input path. Current AQI is checked against PM2.5. The original notebook cells are preserved in export_model.ipynb; only an export cell is appended. Historical output tables and plots are embedded from the supplied notebook. No live data or fabricated predictions. Precaution text is added for the website, not from the notebook. Use matching library versions if loading exported files fails.
